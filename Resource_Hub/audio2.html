@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Audios - SUKOON Psychoeducational Resource Hub</title>
+  <link href="https://fonts.googleapis.com/css?family=Inter:400,600,700&display=swap" rel="stylesheet" />
+  <style>
+    /* Fixed background container */
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: 'Inter', sans-serif;
+      color: #e2e8f0;
+      position: relative;
+      overflow-x: hidden;
+      background: url('background.jpg') center center / cover no-repeat fixed;
+    }
+    #overlay {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100vw;
+      height: 100vh;
+      background-color: rgba(0,0,0,0.35);
+      backdrop-filter: blur(4px);
+      z-index: -1;
+    }
+    h1 {
+      text-align: center;
+      color: #fff;
+      margin: 2rem 0 1rem;
+      font-weight: 700;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.8);
+    }
+    .audio-card {
+      background: rgba(255,255,255,0.1);
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+      padding: 1rem 1.5rem;
+      margin: 1rem auto;
+      max-width: 900px;
+      display: flex;
+      gap: 1.5rem;
+      align-items: flex-start;
+      color: #f0f9ff;
+      transition: background-color 0.3s ease;
+    }
+    .audio-card:hover {
+      background: rgba(255,255,255,0.15);
+    }
+    .iframe-container {
+      position: relative;
+      flex: 0 0 480px;
+      height: 270px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+      background: black;
+    }
+    .iframe-container iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+    .audio-info {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-width: 0;
+    }
+    .audio-title {
+      font-weight: 700;
+      font-size: 1.25rem;
+      margin-bottom: 0.5rem;
+      color: #0055ff;
+      text-shadow: 0 1px 3px rgba(248, 245, 245, 0.8);
+      overflow-wrap: break-word;
+    }
+    .audio-desc {
+      font-size: 1rem;
+      line-height: 1.5;
+      max-height: 6em;
+      overflow: auto;
+      color: #00bfff;
+      text-shadow: 0 1px 2px rgba(255, 253, 253, 0.6);
+      padding-right: 0.3rem;
+      overflow-wrap: break-word;
+    }
+    @media (max-width: 768px) {
+      .audio-card {
+        flex-direction: column;
+        max-width: 100%;
+        padding: 1rem;
+      }
+      .iframe-container {
+        flex: unset;
+        height: auto;
+        padding-bottom: 56.25%;
+        position: relative;
+      }
+      .iframe-container iframe {
+        position: absolute;
+        top: 0; left: 0;
+        width: 100%;
+        height: 100%;
+      }
+      .audio-info {
+        min-width: auto;
+        margin-top: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="overlay"></div>
+
+  <h1>Audio Resources</h1>
+
+  <div class="audio-card">
+    <div class="iframe-container">
+      <iframe src="https://www.youtube.com/embed/oS6KlpzDNS0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+    <div class="audio-info">
+      <div class="audio-title">Positive Affirmations for Peace and Calm | Reduce Stress & Anxiety (Audio)</div>
+      <div class="audio-desc">A calming audio to promote peace and reduce anxiety symptoms, easily accessible for daily listening.</div>
+    </div>
+  </div>
+
+  <div class="audio-card">
+    <div class="iframe-container">
+      <iframe src="https://www.youtube.com/embed/YzRUEmqDJd8" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+    <div class="audio-info">
+      <div class="audio-title">GUIDED MEDITATION for Healing Anxiety, PTSD, Panic & Stress (Audio)</div>
+      <div class="audio-desc">Guided meditation sessions targeting anxiety, PTSD, and panic, designed to soothe your mind.</div>
+    </div>
+  </div>
+
+  <div class="audio-card">
+    <div class="iframe-container">
+      <iframe src="https://www.youtube.com/embed/nkkpE6xdcnU" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+    <div class="audio-info">
+      <div class="audio-title">Anxiety Relief Music | Feel Safe & Secure | Let go of Fear & Gain Confidence | Root Chakra Healing (Audio)</div>
+      <div class="audio-desc">Music crafted to relieve anxiety and promote feelings of safety, confidence, and calm.</div>
+    </div>
+  </div>
+
+  <div class="audio-card">
+    <div class="iframe-container">
+      <iframe src="https://www.youtube.com/embed/IPmXzg0ZL80" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+    <div class="audio-info">
+      <div class="audio-title">Buddhist Sound Therapy for Anxiety and Stress Management (Audio)</div>
+      <div class="audio-desc">Meditative sound therapy to help manage anxiety and stress, rooted in Buddhist traditions.</div>
+    </div>
+  </div>
+
+  <div class="audio-card">
+    <div class="iframe-container">
+      <iframe src="https://www.youtube.com/embed/bPwlj4-INv4" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+    <div class="audio-info">
+      <div class="audio-title">The 40Hz "MIRACLE" Repair Frequency for Depression & Anxiety (Audio)</div>
+      <div class="audio-desc">A therapeutic frequency aimed at repairing brain function to alleviate depression and anxiety symptoms.</div>
+    </div>
+  </div>
+
+  <div class="audio-card">
+    <div class="iframe-container">
+      <iframe src="https://www.youtube.com/embed/3pNpHZ1yv3I" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+    </div>
+    <div class="audio-info">
+      <div class="audio-title">Mindfulness for ADHD</div>
+      <div class="audio-desc">Practicing mindfulness to improve attention and calm the mind.</div>
+    </div>
+  </div>
+
+  <div class="audio-card">
+    <div class="iframe-container">
+      <iframe src="https://www.youtube.com/embed/pQI64hD2sJw" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+    </div>
+    <div class="audio-info">
+      <div class="audio-title">40 HZ Binaural beats "FOCUS & CONCENTRATION" with Dr. Andrew Huberman</div>
+      <div class="audio-desc">Understanding the connection between ADHD and sleep issues.</div>
+    </div>
+  </div>
+
+  <div class="audio-card">
+    <div class="iframe-container">
+      <iframe src="https://www.youtube.com/embed/7lHlLmB5JaI" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+    </div>
+    <div class="audio-info">
+      <div class="audio-title">Focus Techniques</div>
+      <div class="audio-desc">Audio-guided techniques to help enhance focus and concentration.</div>
+    </div>
+  </div>
+
+  <div class="audio-card">
+    <div class="iframe-container">
+      <iframe src="https://www.youtube.com/embed/kM3FI0UDKxg" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+    </div>
+    <div class="audio-info">
+      <div class="audio-title">Relaxation Music</div>
+      <div class="audio-desc">Soothing music to reduce hyperactivity and anxiety.</div>
+    </div>
+  </div>
+
+  <div class="audio-card">
+    <div class="iframe-container">
+      <iframe src="https://www.youtube.com/embed/VgdAcENXy84" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+    </div>
+    <div class="audio-info">
+      <div class="audio-title">Guided Meditation</div>
+      <div class="audio-desc">Calming guided meditation to manage ADHD symptoms.</div>
+    </div>
+  </div>
+
+</body>
+</html>

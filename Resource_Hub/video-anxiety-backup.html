@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Videos for Anxiety - SUKOON</title>
+  <link href="https://fonts.googleapis.com/css?family=Inter:400,600,700&display=swap" rel="stylesheet" />
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: 'Inter', sans-serif;
+      color: #e2e8f0;
+      position: relative;
+      overflow-x: hidden;
+      background: url('background.jpg') center center / cover no-repeat fixed;
+    }
+    #overlay {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100vw;
+      height: 100vh;
+      background-color: rgba(0,0,0,0.35);
+      backdrop-filter: blur(4px);
+      z-index: -1;
+    }
+    header {
+      padding: 1rem;
+      text-align: center;
+    }
+    header h1 {
+      color: #fff;
+      font-weight: 700;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.8);
+      margin: 2rem 0 1rem;
+    }
+    main.hub-main {
+      max-width: 900px;
+      margin: 0 auto 2rem auto;
+      padding: 1rem;
+      color: #f0f9ff;
+    }
+    .video-card {
+      background: rgba(255,255,255,0.1);
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+      padding: 1rem 1.5rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      gap: 1.5rem;
+      align-items: flex-start;
+      transition: background-color 0.3s ease;
+    }
+    .video-card:hover {
+      background: rgba(255,255,255,0.15);
+    }
+    .iframe-container {
+      position: relative;
+      flex: 0 0 480px;
+      height: 270px; /* 16:9 aspect ratio */
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+      background: black;
+    }
+    .iframe-container iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+    .video-info {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-width: 0;
+    }
+    .video-title {
+      font-weight: 700;
+      font-size: 1.25rem;
+      margin-bottom: 0.5rem;
+      color: #0055ff;
+      text-shadow: 0 1px 3px rgba(248, 245, 245, 0.8);
+      overflow-wrap: break-word;
+    }
+    .video-desc {
+      font-size: 1rem;
+      line-height: 1.4;
+      max-height: 6em;
+      overflow: auto;
+      color: #00bfff;
+      text-shadow: 0 1px 2px rgba(255, 253, 253, 0.6);
+      padding-right: 0.3rem;
+      overflow-wrap: break-word;
+    }
+    .back-link {
+      display: inline-block;
+      margin-top: 2rem;
+      font-weight: 600;
+      color: #0ea5e9;
+      text-decoration: none;
+      border: 2px solid #0ea5e9;
+      padding: 0.5rem 1.2rem;
+      border-radius: 14px;
+      transition: background-color 0.2s, color 0.2s;
+    }
+    .back-link:hover {
+      background-color: #0ea5e9;
+      color: white;
+    }
+    @media (max-width: 768px) {
+      .video-card {
+        flex-direction: column;
+        max-width: 100%;
+        padding: 1rem;
+      }
+      .iframe-container {
+        flex: unset;
+        height: auto;
+        padding-bottom: 56.25%;
+        position: relative;
+      }
+      .iframe-container iframe {
+        position: absolute;
+        top: 0; left: 0;
+        width: 100%;
+        height: 100%;
+      }
+      .video-info {
+        min-width: auto;
+        margin-top: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="overlay"></div>
+
+  <header>
+    <h1>Videos for Anxiety</h1>
+  </header>
+  <main class="hub-main">
+
+    <div class="video-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/1XCObQjSHIs" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="video-info">
+        <div class="video-title">One Thing You Must Do to Overcome Anxiety | Sadhguru</div>
+        <div class="video-desc">Sadhguru talks about how to overcome anxiety disorders without any kind of external support.</div>
+      </div>
+    </div>
+
+    <div class="video-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/ZtBlAXo8LsY" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="video-info">
+        <div class="video-title">The Different Levels of Anxiety</div>
+        <div class="video-desc">Effective techniques and tools for dealing with anxiety.</div>
+      </div>
+    </div>
+
+    <div class="video-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/ZidGozDhOjg" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="video-info">
+        <div class="video-title">How to stop feeling anxious about anxiety | Tim Box | TEDxFolkestone</div>
+        <div class="video-desc">Exploring mindfulness practices to reduce anxiety symptoms.</div>
+      </div>
+    </div>
+
+    <div class="video-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/4QHGYTP5HsE" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="video-info">
+        <div class="video-title">If You Struggle With Anxiety, This Mind Trick Will Change Your Life | Mel Robbins</div>
+        <div class="video-desc">Tips for overcoming anxiety in everyday situations.</div>
+      </div>
+    </div>
+
+    <div class="video-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/lDEkOzvysm0" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="video-info">
+        <div class="video-title">OVERCOME ANXIETY | POWERFUL SPEECH BY JORDAN PETERSON</div>
+        <div class="video-desc">Personal stories and expert advice on coping with anxiety.</div>
+      </div>
+    </div>
+
+    <a href="video.html" class="back-link">Back to Video Categories</a>
+  </main>
+</body>
+</html>

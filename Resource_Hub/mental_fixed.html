@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mental Health Practice Guide - SUKOON</title>
+  <link href="https://fonts.googleapis.com/css?family=Inter:400,600,700&display=swap" rel="stylesheet" />
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: 'Inter', sans-serif;
+      color: #e2e8f0;
+      position: relative;
+      overflow-x: hidden;
+      background: url('background.jpg') center center / cover no-repeat fixed;
+    }
+    #overlay {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100vw;
+      height: 100vh;
+      background-color: rgba(0,0,0,0.35);
+      backdrop-filter: blur(4px);
+      z-index: -1;
+    }
+    header {
+      padding: 1rem;
+      text-align: center;
+    }
+    header h1 {
+      color: #fff;
+      font-weight: 700;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.8);
+      margin: 2rem 0 1rem;
+    }
+    nav.main-nav {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    nav.main-nav a {
+      margin: 0 1rem;
+      color: #0ea5e9;
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 1.1rem;
+    }
+    nav.main-nav a:hover,
+    nav.main-nav a:focus {
+      text-decoration: underline;
+    }
+    main.guide-main {
+      max-width: 900px;
+      margin: 0 auto 2rem auto;
+      padding: 1rem;
+      color: #f0f9ff;
+    }
+    .guide-card {
+      background: rgba(255,255,255,0.1);
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+      padding: 1rem 1.5rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      gap: 1.5rem;
+      align-items: flex-start;
+      transition: background-color 0.3s ease;
+    }
+    .guide-card:hover {
+      background: rgba(255,255,255,0.15);
+    }
+    .iframe-container {
+      position: relative;
+      flex: 0 0 480px;
+      height: 270px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+      background: black;
+    }
+    .iframe-container iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+    .guide-info {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-width: 0;
+    }
+    .guide-title {
+      font-weight: 700;
+      font-size: 1.25rem;
+      margin-bottom: 0.5rem;
+      color: #0055ff;
+      text-shadow: 0 1px 3px rgba(248, 245, 245, 0.8);
+      overflow-wrap: break-word;
+    }
+    .guide-desc {
+      font-size: 1rem;
+      line-height: 1.4;
+      max-height: 6em;
+      overflow: auto;
+      color: #00bfff;
+      text-shadow: 0 1px 2px rgba(255, 253, 253, 0.6);
+      padding-right: 0.3rem;
+      overflow-wrap: break-word;
+    }
+    .back-link {
+      display: inline-block;
+      margin-top: 2rem;
+      font-weight: 600;
+      color: #0ea5e9;
+      text-decoration: none;
+      border: 2px solid #0ea5e9;
+      padding: 0.5rem 1.2rem;
+      border-radius: 14px;
+      transition: background-color 0.2s, color 0.2s;
+    }
+    .back-link:hover {
+      background-color: #0ea5e9;
+      color: white;
+    }
+    @media (max-width: 768px) {
+      .guide-card {
+        flex-direction: column;
+        max-width: 100%;
+        padding: 1rem;
+      }
+      .iframe-container {
+        flex: unset;
+        height: auto;
+        padding-bottom: 56.25%;
+        position: relative;
+      }
+      .iframe-container iframe {
+        position: absolute;
+        top: 0; left: 0;
+        width: 100%;
+        height: 100%;
+      }
+      .guide-info {
+        min-width: auto;
+        margin-top: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="overlay"></div>
+
+  <header>
+    <h1>Mental Health Practice Guide</h1>
+  </header>
+
+  <nav class="main-nav">
+    <a href=""></a>
+    <a href=""></a>
+    <a href=""></a>
+    <a href=""></a>
+  </nav>
+
+  <main class="guide-main">
+
+    <div class="guide-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/e9B3QWESkLI?rel=0&modestbranding=1&showinfo=0&fs=1&cc_load_policy=0&iv_load_policy=3&autohide=0&controls=1" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"></iframe>
+      </div>
+      <div class="guide-info">
+        <div class="guide-title">The BEST Exercise To Improve Your Mental Health</div>
+        <div class="guide-desc">As deeply intertwined as they are, mental health isn't discussed often in the world of fitness. It is often a matter of mental health that can prevent people from engaging in the activities required to meet their fitness goals, especially if their goals require actions well beyond their usual lifestyle and willingness.
+
+Interestingly, it may very well be exercise itself that can potentially provide an outlet for people to improve their mental health which might hopefully provide a clearer path in taking continued action for their goals, be it weight loss, building muscle, getting stronger, and so on. According to a new study, the type and intensity of exercise can have different effects on mental health factors, like anxiety and depression. Let's check this new study out and see if we can use the information it provides to help ourselves improve on this very important aspect of life..</div>
+      </div>
+    </div>
+
+    <div class="guide-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/wOGqlVqyvCM?rel=0&modestbranding=1&showinfo=0&fs=1&cc_load_policy=0&iv_load_policy=3&autohide=0&controls=1" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"></iframe>
+      </div>
+      <div class="guide-info">
+        <div class="guide-title">5 Tips to Improve your Mental Health</div>
+        <div class="guide-desc">Yogi, mystic and visionary, Sadhguru is a spiritual master with a difference. An arresting blend of profundity and pragmatism, his life and work serves as a reminder that yoga is a contemporary science, vitally relevant to our times.
+.</div>
+      </div>
+    </div>
+
+    <div class="guide-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/BloutcYWbJg?rel=0&modestbranding=1&showinfo=0&fs=1&cc_load_policy=0&iv_load_policy=3&autohide=0&controls=1" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"></iframe>
+      </div>
+      <div class="guide-info">
+        <div class="guide-title">Listen To This When You Are Feeling Down | Buddhism In English</div>
+        <div class="guide-desc">Join Our  Podcast Account - https://podcasters.spotify.com/pod/sh...
+Join Our TikTok Account -   / theinnerguide2
+Join Our Facebook page -   / buddhisminenglish
+Join our Instagram Account -   / buddhisminenglish
+
+#buddhism #feelingdown #emotional
+Mahamevnawa Bodhignana Monastery,
+Hewagama, Kaduwela, Sri Lanka..</div>
+      </div>
+    </div>
+
+    <div class="guide-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/BHY0FxzoKZE?rel=0&modestbranding=1&showinfo=0&fs=1&cc_load_policy=0&iv_load_policy=3&autohide=0&controls=1" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"></iframe>
+      </div>
+      <div class="guide-info">
+        <div class="guide-title">Wendy Suzuki: The brain-changing benefits of exercise | TED</div>
+        <div class="guide-desc">What's the most transformative thing that you can do for your brain today? Exercise! says neuroscientist Wendy Suzuki. Get inspired to go to the gym as Suzuki discusses the science of how working out boosts your mood and memory -- and protects your brain against neurodegenerative diseases like Alzheimer's.
+</div>
+      </div>
+    </div>
+
+    <div class="guide-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/DtegHApHgLc?rel=0&modestbranding=1&showinfo=0&fs=1&cc_load_policy=0&iv_load_policy=3&autohide=0&controls=1" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"></iframe>
+      </div>
+      <div class="guide-info">
+        <div class="guide-title">CHEST PAIN RELEASE from Stress | 10 Minute Daily Routines</div>
+        <div class="guide-desc">Do you feel chest pain from stress? Try this tapping routine to get the stuffiness out of your lungs and heart.
+
+✨ADDITIONAL RESOURCES
+Tools for your brain and body ► https://linktr.ee/_BETV
+FREE Guide & Practice: Vagus Nerve Reset  ►  Your https://info.bodynbrain.com/betv-freebie
+
+WHAT IS BRAIN EDUCATION TV?
+Brain Education TV shares mind-body wellness techniques designed to help you feel better—physically, emotionally, and energetically. Our videos are rooted in Brain Education, a proven method developed in South Korea and backed by over 40 years of research and application. Practiced by millions around the world, it empowers you to use the full potential of your brain to create positive change in your life. Whether you're navigating stress, fatigue, anxiety, or simply seeking more energy and clarity, we're here to support you with practical tools that work.
+
+WHY THIS MATTERS
+In today's world, so many silently struggle with emotional and mental challenges. We believe it's time to bring those conversations into the light—with compassion, honesty, and real solutions.
+You don't have to figure it all out alone.
+.</div>
+      </div>
+    </div>
+
+    <div class="guide-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/30VMIEmA114?rel=0&modestbranding=1&showinfo=0&fs=1&cc_load_policy=0&iv_load_policy=3&autohide=0&controls=1" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"></iframe>
+      </div>
+      <div class="guide-info">
+        <div class="guide-title">The 5-4-3-2-1 Method: A Grounding Exercise to Manage Anxiety</div>
+        <div class="guide-desc">Feeling anxious? Grounding exercises can help to calm anxious thoughts and keep you focused and mindful in your environment. The 5-4-3-2-1 method is a grounding exercise that can be done almost anywhere and it doesn't require any equipment or materials- just your brain! Take a few minutes to learn how to complete the exercise and then try it for yourself.
+.</div>
+      </div>
+    </div>
+
+    <div class="guide-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/DtegHApHgLc?rel=0&modestbranding=1&showinfo=0&fs=1&cc_load_policy=0&iv_load_policy=3&autohide=0&controls=1" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"></iframe>
+      </div>
+      <div class="guide-info">
+        <div class="guide-title">CHEST PAIN RELEASE from Stress | 10 Minute Daily Routines</div>
+        <div class="guide-desc">Simple grounding practices to stay present and reduce anxiety in stressful moments.</div>
+      </div>
+    </div>
+
+    <div class="guide-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/zqJ2OMwP2n4?rel=0&modestbranding=1&showinfo=0&fs=1&cc_load_policy=0&iv_load_policy=3&autohide=0&controls=1" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"></iframe>
+      </div>
+      <div class="guide-info">
+        <div class="guide-title">Guided Relaxation Techniques- Progressive Muscle Relaxation (PMR)</div>
+        <div class="guide-desc">One of the best guided relaxation techniques called Progressive Muscle Relaxation or PMR.</div>
+      </div>
+    </div>
+
+    <a href="index.html" class="back-link">Back to Resource center</a>
+  </main>
+</body>
+</html>

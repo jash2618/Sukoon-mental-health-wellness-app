@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anxiety Podcasts - SUKOON</title>
+  <link href="https://fonts.googleapis.com/css?family=Inter:400,600,700&display=swap" rel="stylesheet" />
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: 'Inter', sans-serif;
+      color: #e2e8f0;
+      position: relative;
+      overflow-x: hidden;
+      background: url('background.jpg') center center / cover no-repeat fixed;
+    }
+    #overlay {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100vw;
+      height: 100vh;
+      background-color: rgba(0,0,0,0.35);
+      backdrop-filter: blur(4px);
+      z-index: -1;
+    }
+    header {
+      padding: 1rem;
+      text-align: center;
+    }
+    header h1 {
+      color: #fff;
+      font-weight: 700;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.8);
+      margin: 2rem 0 1rem;
+    }
+    main.hub-main {
+      max-width: 900px;
+      margin: 0 auto 2rem auto;
+      padding: 1rem;
+      color: #f0f9ff;
+    }
+    .podcast-card {
+      background: rgba(255,255,255,0.1);
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+      padding: 1rem 1.5rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      gap: 1.5rem;
+      align-items: flex-start;
+      transition: background-color 0.3s ease;
+    }
+    .podcast-card:hover {
+      background: rgba(255,255,255,0.15);
+    }
+    .iframe-container {
+      position: relative;
+      flex: 0 0 480px;
+      height: 270px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+      background: black;
+    }
+    .iframe-container iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+    .podcast-info {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-width: 0;
+    }
+    .podcast-title {
+      font-weight: 700;
+      font-size: 1.25rem;
+      margin-bottom: 0.5rem;
+      color: #0055ff;
+      text-shadow: 0 1px 3px rgba(248, 245, 245, 0.8);
+      overflow-wrap: break-word;
+    }
+    .podcast-desc {
+      font-size: 1rem;
+      line-height: 1.4;
+      max-height: 6em;
+      overflow: auto;
+      color: #00bfff;
+      text-shadow: 0 1px 2px rgba(255, 253, 253, 0.6);
+      padding-right: 0.3rem;
+      overflow-wrap: break-word;
+    }
+    .back-link {
+      display: inline-block;
+      margin-top: 2rem;
+      font-weight: 600;
+      color: #0ea5e9;
+      text-decoration: none;
+      border: 2px solid #0ea5e9;
+      padding: 0.5rem 1.2rem;
+      border-radius: 14px;
+      transition: background-color 0.2s, color 0.2s;
+    }
+    .back-link:hover {
+      background-color: #0ea5e9;
+      color: white;
+    }
+    @media (max-width: 768px) {
+      .podcast-card {
+        flex-direction: column;
+        max-width: 100%;
+        padding: 1rem;
+      }
+      .iframe-container {
+        flex: unset;
+        height: auto;
+        padding-bottom: 56.25%;
+        position: relative;
+      }
+      .iframe-container iframe {
+        position: absolute;
+        top: 0; left: 0;
+        width: 100%;
+        height: 100%;
+      }
+      .podcast-info {
+        min-width: auto;
+        margin-top: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="overlay"></div>
+
+  <header>
+    <h1>Podcasts for Anxiety</h1>
+  </header>
+  <main class="hub-main">
+
+    <div class="podcast-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/FJ5tXuBi4EM" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="podcast-info">
+        <div class="podcast-title">The Secret to Stopping Anxiety & Fear (That Actually Works) | The Mel Robbins Podcast</div>
+        <div class="podcast-desc">If you struggle with anxiety, this episode will change your life.
+
+In today’s conversation, Mel sits down with Harvard Medical School psychologist and world-renowned anxiety expert Dr. David Rosmarin — and he’s about to flip everything you think you know about anxiety on its head.</div>
+      </div>
+    </div>
+
+    <div class="podcast-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/G0P2L1BbkP0" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="podcast-info">
+        <div class="podcast-title">Anxiety Toolkit: Understanding Its Effects On Your Mind and Body | The Mel Robbins Podcast</div>
+        <div class="podcast-desc">Part 1 of this exclusive series is packed with tactical takeaways and features Dr. Russell Kennedy, one of the world's most respected medical experts on anxiety (@theanxietymd ).</div>
+      </div>
+    </div>
+
+    <div class="podcast-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/1XCObQjSHIs" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="podcast-info">
+        <div class="podcast-title">One Thing You Must Do to Overcome Anxiety | Sadhguru</div>
+        <div class="podcast-desc">Exploring mindfulness practices to reduce anxiety symptoms.</div>
+      </div>
+    </div>
+
+    <div class="podcast-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/ds9pEAB72kI" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="podcast-info">
+        <div class="podcast-title">Calming Anxiety When Nothing Works | Joshua Fletcher | TEDxManchester</div>
+        <div class="podcast-desc">In Calming Anxiety When Nothing Works, Joshua Fletcher dives into the frustrating cycle of anxiety and why common “quick fixes” often fall short. Designed for anyone who fears anxiety, lives with it chronically, struggles with panic attacks, intrusive thoughts, or overthinking, this talk offers a fresh perspective. Drawing on his experiences as a psychotherapist and a former anxiety sufferer, Joshua blends humor, personal anecdotes, and actionable insights to empower audiences. Through the concept of wilful tolerance, he provides a practical and relatable approach to breaking free from the fear of anxiety..</div>
+      </div>
+    </div>
+
+    <div class="podcast-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/eAK14VoY7C0" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="podcast-info">
+        <div class="podcast-title">How to deal with Depression and Anxiety? By Sandeep Maheshwari I Hindi</div>
+        <div class="podcast-desc">Sandeep Maheshwari is a name among millions who struggled, failed and surged ahead in search of success, happiness and contentment. Just like any middle class guy, he too had a bunch of unclear dreams and a blurred vision of his goals in life. All he had was an undying learning attitude to hold on to. Rowing through ups and downs, it was time that taught him the true meaning of his life.</div>
+      </div>
+    </div>
+
+    <a href="podcast.html" class="back-link">Back to Podcast Categories</a>
+  </main>
+
+</body>
+</html>

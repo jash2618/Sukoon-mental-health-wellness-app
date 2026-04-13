@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ADHD Videos - SUKOON</title>
+  <link href="https://fonts.googleapis.com/css?family=Inter:400,600,700&display=swap" rel="stylesheet" />
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: 'Inter', sans-serif;
+      color: #e2e8f0;
+      position: relative;
+      overflow-x: hidden;
+      background: url('background.jpg') center center / cover no-repeat fixed;
+    }
+    #overlay {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100vw;
+      height: 100vh;
+      background-color: rgba(0,0,0,0.35);
+      backdrop-filter: blur(4px);
+      z-index: -1;
+    }
+    header {
+      padding: 1rem;
+      text-align: center;
+    }
+    header h1 {
+      color: #fff;
+      font-weight: 700;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.8);
+      margin: 2rem 0 1rem;
+    }
+    main.hub-main {
+      max-width: 900px;
+      margin: 0 auto 2rem auto;
+      padding: 1rem;
+      color: #f0f9ff;
+    }
+    .video-card {
+      background: rgba(255,255,255,0.1);
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+      padding: 1rem 1.5rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      gap: 1.5rem;
+      align-items: flex-start;
+      transition: background-color 0.3s ease;
+    }
+    .video-card:hover {
+      background: rgba(255,255,255,0.15);
+    }
+    .iframe-container {
+      position: relative;
+      flex: 0 0 480px;
+      height: 270px; /* 16:9 aspect ratio */
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+      background: black;
+    }
+    .iframe-container iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+    .video-info {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-width: 0;
+    }
+    .video-title {
+      font-weight: 700;
+      font-size: 1.25rem;
+      margin-bottom: 0.5rem;
+      color: #0055ff;
+      text-shadow: 0 1px 3px rgba(248, 245, 245, 0.8);
+      overflow-wrap: break-word;
+    }
+    .video-desc {
+      font-size: 1rem;
+      line-height: 1.4;
+      max-height: 6em;
+      overflow: auto;
+      color: #00bfff;
+      text-shadow: 0 1px 2px rgba(255, 253, 253, 0.6);
+      padding-right: 0.3rem;
+      overflow-wrap: break-word;
+    }
+    .back-link {
+      display: inline-block;
+      margin-top: 2rem;
+      font-weight: 600;
+      color: #0ea5e9;
+      text-decoration: none;
+      border: 2px solid #0ea5e9;
+      padding: 0.5rem 1.2rem;
+      border-radius: 14px;
+      transition: background-color 0.2s, color 0.2s;
+    }
+    .back-link:hover {
+      background-color: #0ea5e9;
+      color: white;
+    }
+    @media (max-width: 768px) {
+      .video-card {
+        flex-direction: column;
+        max-width: 100%;
+        padding: 1rem;
+      }
+      .iframe-container {
+        flex: unset;
+        height: auto;
+        padding-bottom: 56.25%;
+        position: relative;
+      }
+      .iframe-container iframe {
+        position: absolute;
+        top: 0; left: 0;
+        width: 100%;
+        height: 100%;
+      }
+      .video-info {
+        min-width: auto;
+        margin-top: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="overlay"></div>
+
+  <header>
+    <h1>Videos for ADHD</h1>
+  </header>
+  <main class="hub-main">
+
+    <div class="video-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/D7QUxM0IPdU" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="video-info">
+        <div class="video-title">Every ADHD Symptom EXPLAINED in 12 Minutes</div>
+        <div class="video-desc">Ever feel like your brain has a mind of its own? Like focus is a fleeting thought and keeping organized is a superpower you just don't have? You're not alone. In this video, we're cutting through the noise to explain every major ADHD symptom in simple, relatable terms. This isn't just about hyperactive kids; it's about understanding the unique neurological reality that impacts millions of adults too.
+
+We'll break down the 12 key symptoms that often go misunderstood, from the frustrating "time blindness" that makes you perpetually late, to the intense emotional swings of "emotional dysregulation," and even the surprising power (and pitfalls) of "hyperfocus."</div>
+      </div>
+    </div>
+
+    <div class="video-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/u-JGYJA6udQ" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="video-info">
+        <div class="video-title">Stop Wasting Your ADHD Life.</div>
+        <div class="video-desc">In this video Nik goes over how to beat procrastination, executive paralysis, low motivation and focus, and what he learned after 26 years of having ADHD. He hopes this video was able to boost your dopamine.</div>
+      </div>
+    </div>
+
+    <div class="video-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/JiwZQNYlGQI" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="video-info">
+        <div class="video-title">Failing at Normal: An ADHD Success Story | Jessica McCabe | TEDxBratislava</div>
+        <div class="video-desc">Jessica McCabe tell us the story of her life. Once a gifted child with bright future, who later lives a life of a constant failures, because of her ADHD diagnosis. Until one thing changed everything and she realized, that she is not alone. Her Youtube channel HowtoADHD is dedicated to help not only people with ADHD, but also their parents, partners and teachers and to remind them, that they are not alone. Jessica McCabe nám rozpráva príbeh svojho života. Kedysi nadané dieťa so žiarivou budúcnosťou, ktoré neskôr žije život plný neustálych neúspechov, len kvôli jednej veci - jej ADHD diagnóze. Až do momentu kedy sa všetko zmení a ona si uvedomí, že v tom nie je sama. Jej YouTube kanál HowtoADHD je venovaný pomoci a usmerňovaniu nielen ľudí s ADHD ale takisto aj ich rodičom, partnerom a učiteľom a takisto aj odkazu, že v tom nie sú nikdy samí. Jessica is the author of popular YouTube series How to ADHD focused on educating and supporting ADHD brains around the world. This talk was given at a TEDx event using the TED conference format but independently organized by a local community.</div>
+      </div>
+    </div>
+
+    <div class="video-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/Dm_q2lIF30g" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="video-info">
+        <div class="video-title">6 Signs and Symptoms Of ADHD</div>
+        <div class="video-desc">Attention deficit hyperactivity disorder or ADHD is a disorder marked by an ongoing pattern of inattention or hyperactivity that interferes with functioning and development. Though ADHD is diagnosed during childhood, it can also affect adults. To help you understand more about ADHD, here are the signs and symptoms that you should look out for.</div>
+      </div>
+    </div>
+
+    <div class="video-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/5l2RIOhDXvU" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="video-info">
+        <div class="video-title">What is ADHD?</div>
+        <div class="video-desc">There are different types of ADHD: inattentive, hyperactive/impulsive, and combined. ADHD impacts kids, teenagers, and adults but is treatable with the help of professionals.</div>
+      </div>
+    </div>
+
+    <a href="video.html" class="back-link">Back to Video Categories</a>
+  </main>
+</body>
+</html>

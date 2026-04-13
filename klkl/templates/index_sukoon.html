@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+
+{% block title %}Psychologist Booking System{% endblock %}
+
+{% block content %}
+<div class="hero-section">
+    <h1 class="hero-title">Welcome to <span style="color: #009bd6;">SUKOON</span></h1>
+    <p class="hero-description">
+        Connect with qualified psychologists and take the first step towards better mental health.
+        Book online or offline appointments that fit your schedule and comfort level.
+    </p>
+    <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 30px;">
+        <a href="{{ url_for('book_online') }}" class="btn btn-primary">
+            <i class="fas fa-video"></i>
+            Book Online Session
+        </a>
+        <a href="{{ url_for('book_offline') }}" class="btn btn-secondary">
+            <i class="fas fa-map-marker-alt"></i>
+            Book In-Person Session
+        </a>
+    </div>
+</div>
+
+<div class="card" style="max-width: 800px; margin: 40px auto;">
+    <div class="card-header">
+        <h2>Why Choose SUKOON?</h2>
+        <p>Professional mental health support tailored to your needs</p>
+    </div>
+    <div class="grid grid-3">
+        <div class="psychologist-card">
+            <div class="psychologist-avatar">
+                <i class="fas fa-shield-alt"></i>
+            </div>
+            <h3>Safe & Secure</h3>
+            <p>Your privacy and confidentiality are our top priorities. All sessions are completely confidential.</p>
+        </div>
+        <div class="psychologist-card">
+            <div class="psychologist-avatar">
+                <i class="fas fa-clock"></i>
+            </div>
+            <h3>Flexible Scheduling</h3>
+            <p>Choose from online or offline appointments that fit your schedule and comfort level.</p>
+        </div>
+        <div class="psychologist-card">
+            <div class="psychologist-avatar">
+                <i class="fas fa-user-md"></i>
+            </div>
+            <h3>Qualified Professionals</h3>
+            <p>Connect with licensed psychologists specializing in various areas of mental health.</p>
+        </div>
+    </div>
+</div>
+
+<div class="hero-section">
+    <h2 style="font-family: 'Dancing Script', cursive; font-size: 28px; color: #0b3a67; margin-bottom: 20px;">Ready to Begin Your Journey?</h2>
+    <p class="hero-description" style="margin-bottom: 30px;">
+        Take the first step towards better mental health today. Our caring professionals are here to support you.
+    </p>
+    <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+        <a href="{{ url_for('register') }}" class="btn btn-primary">
+            <i class="fas fa-user-plus"></i>
+            Get Started
+        </a>
+        <a href="{{ url_for('login') }}" class="btn btn-secondary">
+            <i class="fas fa-sign-in-alt"></i>
+            Sign In
+        </a>
+    </div>
+</div>
+{% endblock %}

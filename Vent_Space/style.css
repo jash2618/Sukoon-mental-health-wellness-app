@@ -1,0 +1,204 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@300;400;500&display=swap');
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.music-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+    font-weight: 600;
+    color: #3e2f2f;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+    
+        margin-top: 20px;
+      
+  }
+
+/* Song text */
+#results p {
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    color: #333;
+}
+
+/* Search box */
+#searchInput {
+    width: 220px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 16px;
+    color: #222;
+    background: white;
+    outline: none;
+}
+
+button {
+    background: #ff7a45;
+    border-radius: 20px;
+    padding: 8px 16px;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #ff6a2f;
+}
+
+/* Search results */
+#results {
+    margin-top: 20px;
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+/* Each song item */
+#results div {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 14px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    transition: 0.3s ease;
+}
+
+#results div:hover {
+    transform: translateY(-2px);
+}
+
+/* Song text */
+#results p {
+    margin: 0 0 8px;
+    color: #222;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+/* Spotify player */
+#player {
+    margin-top: 20px;
+}
+/* Make white section relative */
+.info-section {
+    position: relative;
+  }
+  
+  /* Ribbon top-left */
+  .decor-ribbon {
+    position: absolute;
+    top: 130px;   /* moved downward */
+    left: 20px;
+    z-index: 50;
+  }
+  
+  .decor-ribbon img {
+    width: 150px;   /* bigger ribbon */
+  }
+  
+  /* Lamp top-right */
+  .decor-lamp {
+    position: absolute;
+    top: 0px;
+    right: 20px;
+    z-index: 20;
+  }
+  
+  .decor-lamp img {
+    width: 250px;
+    animation: glow 3s ease-in-out infinite;
+  }
+  
+  /* Soft lamp glow */
+  @keyframes glow {
+    0% { opacity: 0.85; }
+    50% { opacity: 1; }
+    100% { opacity: 0.85; }
+  }
+  #saveEntryBtn {
+    margin-top: 20px;
+    padding: 14px 28px;
+    border: none;
+    background: #ff884d;
+    color: white;
+    border-radius: 14px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  #saveEntryBtn:hover {
+    background: #ff6d2d;
+    transform: translateY(-3px) scale(1.03);
+    box-shadow: 0 8px 16px rgba(255,136,77,0.3);
+  }
+  
+  #savedEntries {
+    margin-top: 25px;
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+    scroll-behavior: smooth;
+  }
+  
+  #savedEntries::-webkit-scrollbar {
+    height: 8px;
+  }
+  
+  #savedEntries::-webkit-scrollbar-thumb {
+    background: #d8b89f;
+    border-radius: 10px;
+  }
+  
+  .entry-card {
+    min-width: 280px;
+    max-width: 320px;
+    flex-shrink: 0;
+    background: #fffaf5;
+    padding: 18px;
+    border-radius: 18px;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+    color: #2f2a26;
+    position: relative;
+  }
+  
+  .entry-card h3 {
+    margin: 0;
+    font-size: 24px;
+  }
+  
+  .entry-card p {
+    margin: 12px 0;
+    
+    color: #3b332d;
+  font-size: 15px;
+  line-height: 1.5;
+  }
+  
+  .entry-card small {
+    color: gray;
+    font-size: 13px;
+  }
+  .entry-card .emoji {
+    font-size: 24px;
+  }
+  
+  .entry-card .timestamp {
+    color: #7a6f66;
+    font-size: 12px;
+  }
+  .delete-btn {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    background: transparent;
+    border: none;
+    font-size: 20px;
+    color: #a0522d;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  .delete-btn:hover {
+    color: #ff7043;
+    transform: scale(1.1);
+  }

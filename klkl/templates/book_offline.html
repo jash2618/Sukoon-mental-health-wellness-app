@@ -1,0 +1,183 @@
+{% extends "base.html" %}
+
+{% block title %}Offline Booking - MindCare{% endblock %}
+
+{% block content %}
+<div class="booking-container">
+    <div class="container">
+        <div class="booking-header">
+            <h1>Book Offline Session</h1>
+            <p>Meet our psychologists in-person at their clinics</p>
+        </div>
+        
+        <div class="psychologists-grid">
+            {% for psychologist in psychologists %}
+            <div class="psychologist-card" data-psychologist-id="{{ psychologist.id }}">
+                <div class="psychologist-header">
+                    <div class="psychologist-avatar">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <div class="psychologist-info">
+                        <h3>{{ psychologist.name }}</h3>
+                        <p class="specialization">{{ psychologist.specialization }}</p>
+                        <div class="psychologist-meta">
+                            <span class="meta-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                {{ psychologist.city }}
+                            </span>
+                            <span class="meta-item">
+                                <i class="fas fa-phone"></i>
+                                {{ psychologist.phone }}
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="psychologist-actions">
+                    <button class="btn btn-primary view-availability" data-psychologist-id="{{ psychologist.id }}">
+                        <i class="fas fa-calendar"></i>
+                        View Availability
+                    </button>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+        
+        <!-- Booking Modal -->
+        <div id="bookingModal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Book Appointment</h3>
+                    <span class="close">&times;</span>
+                </div>
+                <div class="modal-body">
+                    <form id="bookingForm">
+                        <input type="hidden" id="psychologistId" name="psychologist_id">
+                        <input type="hidden" id="appointmentType" name="appointment_type" value="offline">
+                        
+                        <div class="form-group">
+                            <label for="appointmentDate">Select Date</label>
+                            <input type="date" id="appointmentDate" name="appointment_date" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="appointmentTime">Select Time</label>
+                            <select id="appointmentTime" name="appointment_time" required>
+                                <option value="">Choose a time slot</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="notes">Additional Notes (Optional)</label>
+                            <textarea id="notes" name="notes" rows="3" placeholder="Any specific concerns or preferences..."></textarea>
+                        </div>
+                        
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-secondary" id="cancelBooking">Cancel</button>
+                            <button type="submit" class="btn btn-primary">Book Appointment</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Same JS as book_online.html
+    const modal = document.getElementById('bookingModal');
+    const closeBtn = document.querySelector('.close');
+    const cancelBtn = document.getElementById('cancelBooking');
+    const bookingForm = document.getElementById('bookingForm');
+    
+    document.querySelectorAll('.view-availability').forEach(btn => {
+        btn.addEventListener('click', function() {
+            const psychologistId = this.getAttribute('data-psychologist-id');
+            document.getElementById('psychologistId').value = psychologistId;
+            loadAvailability(psychologistId);
+            modal.style.display = 'block';
+        });
+    });
+    
+    closeBtn.addEventListener('click', () => modal.style.display = 'none');
+    cancelBtn.addEventListener('click', () => modal.style.display = 'none');
+    window.addEventListener('click', (e) => {
+        if (e.target === modal) modal.style.display = 'none';
+    });
+    
+    function loadAvailability(psychologistId) {
+        fetch(`/get_availability/${psychologistId}`)
+            .then(response => response.json())
+            .then(data => {
+                const timeSelect = document.getElementById('appointmentTime');
+                timeSelect.innerHTML = '<option value="">Choose a time slot</option>';
+                
+                if (data.offline) {
+                    const availability = JSON.parse(data.offline);
+                    let selectedDate = document.getElementById('appointmentDate').value;
+                    if (!selectedDate) {
+                        const today = new Date().toISOString().split('T')[0];
+                        document.getElementById('appointmentDate').value = today;
+                        selectedDate = today;
+                    }
+                    const dayName = getDayName(selectedDate);
+                    
+                    if (availability[dayName] && availability[dayName].length > 0) {
+                        availability[dayName].forEach(timeSlot => {
+                            const option = document.createElement('option');
+                            option.value = timeSlot;
+                            option.textContent = timeSlot;
+                            timeSelect.appendChild(option);
+                        });
+                    } else {
+                        timeSelect.innerHTML += '<option disabled>No slots available today</option>';
+                    }
+                }
+            })
+            .catch(error => {
+                console.error('Error loading availability:', error);
+                const timeSelect = document.getElementById('appointmentTime');
+                timeSelect.innerHTML += '<option disabled>Error loading availability</option>';
+            });
+    }
+    
+    document.getElementById('appointmentDate').addEventListener('change', function() {
+        const psychologistId = document.getElementById('psychologistId').value;
+        if (psychologistId) {
+            loadAvailability(psychologistId);
+        }
+    });
+    
+    bookingForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const formData = new FormData(this);
+        const data = Object.fromEntries(formData);
+        
+        fetch('/book_appointment', {
+            method: 'POST',
+            headers: {'Content-Type': 'application/json'},
+            body: JSON.stringify(data)
+        })
+        .then(response => response.json())
+        .then(result => {
+            if (result.success) {
+                alert('Appointment booked successfully!');
+                modal.style.display = 'none';
+                bookingForm.reset();
+            } else {
+                alert('Error: ' + result.message);
+            }
+        })
+        .catch(error => alert('Booking error'));
+    });
+    
+    function getDayName(dateString) {
+        const days = ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday'];
+        const date = new Date(dateString);
+        return days[date.getDay()];
+    }
+});
+</script>
+{% endblock %}
+

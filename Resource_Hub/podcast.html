@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Podcasts - SUKOON Psychoeducational Resource Hub</title>
+  <link href="https://fonts.googleapis.com/css?family=Inter:400,600,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* Centering and styling for podcast problem boxes */
+    .hub-main {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      min-height: calc(100vh - 160px);
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 1rem;
+      text-align: center;
+    }
+    .problem-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+      margin-top: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    .problem-box {
+      cursor: pointer;
+      background: #e0f2fe;
+      border-radius: 12px;
+      padding: 1.5rem 1.8rem;
+      font-weight: 600;
+      font-size: 1rem;
+      color: #0ea5e9;
+      text-align: center;
+      width: 140px;
+      box-shadow: 0 4px 12px rgba(14, 165, 233, 0.3);
+      transition: background-color 0.2s, transform 0.2s;
+      user-select: none;
+    }
+    .problem-box:hover,
+    .problem-box:focus {
+      background: #bae6fd;
+      transform: scale(1.05);
+      outline: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="hub-bg">
+    <div class="hub-overlay"></div>
+
+    <!-- Header & Navigation -->
+    <header class="hub-header">
+      <img src="logo.png" alt="Sukoon logo" class="hub-logo" onerror="this.style.display='none';" />
+      <div>
+        <h1 class="hub-title">SUKOON</h1>
+        <p class="hub-subtitle">where you pause</p>
+      </div>
+    </header>
+    <nav class="hub-nav">
+      <a href="video.html">Videos</a>
+      <a href="audio.html">Audios</a>
+      <a href="podcast.html" class="hub-nav-active">Podcasts</a>
+    </nav>
+
+    <main class="hub-main">
+      <h2 class="hub-heading">Select Mental Health Problem</h2>
+      <p class="hub-desc">
+        Click on a mental health problem to explore podcasts tailored for you.
+      </p>
+
+      <div class="problem-container">
+        <div class="problem-box" tabindex="0" onclick="location.href='podcast-adhd.html'" onkeypress="if(event.key==='Enter') location.href='podcast-adhd.html'">ADHD</div>
+        <div class="problem-box" tabindex="0" onclick="location.href='podcast-anxiety.html'" onkeypress="if(event.key==='Enter') location.href='podcast-anxiety.html'">Anxiety</div>
+        <div class="problem-box" tabindex="0" onclick="location.href='podcast-stress.html'" onkeypress="if(event.key==='Enter') location.href='podcast-stress.html'">Stress</div>
+        <div class="problem-box" tabindex="0" onclick="location.href='podcast-depression.html'" onkeypress="if(event.key==='Enter') location.href='podcast-depression.html'">Depression</div>
+        <div class="problem-box" tabindex="0" onclick="location.href='podcast-addiction.html'" onkeypress="if(event.key==='Enter') location.href='podcast-addiction.html'">Addiction</div>
+      </div>
+
+      <div class="hub-tip">
+        Tip: Select a mental health problem above to find helpful podcasts.
+      </div>
+    </main>
+
+    <footer class="hub-footer">
+      © 2025 SUKOON — Department of Student Welfare
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUKOON • Home</title>
+    <link rel="stylesheet" href="home.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="logo.png">
+    <meta name="description" content="SUKOON — a calm space to pause and find balance.">
+    <meta name="theme-color" content="#009bd6">
+    <style>
+      /* Fallback minimal styling if CSS fails to load */
+      body{margin:0;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="#">
+                <img src="logo.png" alt="SUKOON" class="brand-logo">
+            </a>
+            <nav class="primary-nav" aria-label="Primary">
+                <a href="http://localhost:5005/" class="nav-link">Consult</a>
+<a href="resources.html" class="nav-link">Resource Centre</a>
+                <a href="Vent_Space/index.html" class="nav-link">Vent Space</a>
+            </nav>
+            <nav class="auth-nav" aria-label="Account">
+                <a href="login.html" class="auth-cta">Login / Register</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="content">
+        <section class="hero">
+            <div class="centerpiece" role="group" aria-label="Calming action">
+                <button class="sun-button" aria-label="Panic calm button" onclick="window.location.href='panic.html';">
+                    <span class="sun-label">panic</span>
+                </button>
+            </div>
+            <p class="soothing-intro">
+                Welcome to <span class="brand-accent">Sukoon</span> — where peace finds you
+                <span class="intro-emoji" aria-hidden="true">🌸</span>
+            </p>
+
+            <!-- Options lead-in -->
+            <p class="options-intro">Feeling overloaded? <span class="tap-here">Tap here</span> to offload 👩‍⚕️✨</p>
+
+            <!-- Options grid -->
+            <div class="options-grid">
+                <div class="option-card online" aria-label="Consult psychologists online">
+                    <div class="card-illustration" aria-hidden="true">
+                        <!-- calming cloud-message icon -->
+                        <svg width="80" height="80" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6 15.5c-2.2 0-4-1.8-4-4 0-2 1.5-3.7 3.5-4 1-2.3 3.3-3.8 5.9-3.5 2.4.2 4.5 1.8 5.3 4 2.3.2 4.1 2.1 4.1 4.4 0 2.4-2 4.4-4.4 4.4H9l-3 2.2.9-2.5H6z" fill="#e6f4ff" stroke="#60a5fa" stroke-width="1.3"/>
+                            <rect x="8" y="9.8" width="8" height="2" rx="1" fill="#60a5fa" opacity=".9"/>
+                            <rect x="8" y="12.5" width="5.5" height="2" rx="1" fill="#93c5fd"/>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Consult Top Psychologists Online</h3>
+                    <button type="button" class="card-cta" onclick="window.location.href='http://localhost:5005/book_online';">Book Appointment</button>
+                </div>
+
+                <div class="option-card offline" aria-label="Meet your psychologist in-person">
+                    <div class="card-illustration" aria-hidden="true">
+                        <!-- quirky map-pin with heart icon -->
+                        <svg width="80" height="80" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 22s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z" fill="#eef2ff" stroke="#8b5cf6" stroke-width="1.3"/>
+                            <path d="M12 12.8c2.2-1.8 3.6-3.2 2.7-4.6-.7-1-2.2-.9-2.7.4-.6-1.3-2-1.4-2.7-.4-.9 1.4.5 2.8 2.7 4.6z" fill="#a78bfa"/>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Meet Your Psychologist In‑Person</h3>
+                    <button type="button" class="card-cta" onclick="window.location.href='http://localhost:5005/book_offline';">Book Appointment</button>
+                </div>
+
+
+                
+            </div>
+
+            <!-- Games Section -->
+            <section class="games-section">
+                <h2 class="games-title">🎮 Mindful Games</h2>
+                <p class="games-subtitle">Relax and play these soothing games</p>
+                <div class="games-grid">
+                    <div class="game-card" onclick="openGame('wordScramble')">
+                        <div class="game-icon">🔤</div>
+                        <h3 class="game-name">Word Scramble</h3>
+                        <p class="game-desc">Unscramble the words</p>
+                    </div>
+                    <div class="game-card" onclick="openGame('guessNumber')">
+                        <div class="game-icon">🔢</div>
+                        <h3 class="game-name">Guess the Number</h3>
+                        <p class="game-desc">Find the hidden number</p>
+                    </div>
+                    <div class="game-card" onclick="openGame('memoryGame')">
+                        <div class="game-icon">🧠</div>
+                        <h3 class="game-name">Memory Game</h3>
+                        <p class="game-desc">Match the pairs</p>
+                    </div>
+                    <div class="game-card" onclick="openGame('hangman')">
+                        <div class="game-icon">🎯</div>
+                        <h3 class="game-name">Hangman</h3>
+                        <p class="game-desc">Guess the word</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Emergency Contact Section -->
+            <section class="emergency-section">
+                <h2 class="emergency-title">🚨 Emergency Support</h2>
+                <div class="emergency-contacts">
+                    <a href="tel:14416" class="emergency-button">
+                        <div class="phone-icon">📞</div>
+                        <span class="phone-number">14416</span>
+                    </a>
+                    <span class="emergency-or">OR</span>
+                    <a href="tel:18008914416" class="emergency-button">
+                        <div class="phone-icon">📞</div>
+                        <span class="phone-number">1-800 891 4416</span>
+                    </a>
+                </div>
+                <p class="emergency-note">Available 24/7 for immediate mental health support</p>
+            </section>
+
+            <!-- Feedback Form Section -->
+            <section class="feedback-section">
+                <h2 class="feedback-title">Share Your Experience</h2>
+                <form class="feedback-form" id="feedbackForm">
+                    <div class="form-group">
+                        <label for="feedbackName">Name (Optional)</label>
+                        <input type="text" id="feedbackName" name="name" placeholder="Your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="feedbackEmail">Email (Optional)</label>
+                        <input type="email" id="feedbackEmail" name="email" placeholder="your.email@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="feedbackMessage">Your Feedback</label>
+                        <textarea id="feedbackMessage" name="message" placeholder="How has Sukoon helped you? What can we improve?" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="feedbackRating">Rating</label>
+                        <div class="rating-group">
+                            <input type="radio" id="star5" name="rating" value="5">
+                            <label for="star5">⭐</label>
+                            <input type="radio" id="star4" name="rating" value="4">
+                            <label for="star4">⭐</label>
+                            <input type="radio" id="star3" name="rating" value="3">
+                            <label for="star3">⭐</label>
+                            <input type="radio" id="star2" name="rating" value="2">
+                            <label for="star2">⭐</label>
+                            <input type="radio" id="star1" name="rating" value="1">
+                            <label for="star1">⭐</label>
+                        </div>
+                    </div>
+                    <button type="submit" class="feedback-submit">Submit Feedback</button>
+                </form>
+            </section>
+
+        </section>
+    </main>
+
+    <!-- AI Chatbot Button -->
+    <button class="chatbot-toggle" id="chatbotToggle" aria-label="Open AI Assistant">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z" fill="#009bd6"/>
+            <!-- Robot head -->
+            <rect x="8" y="6" width="8" height="6" rx="1" fill="white"/>
+            <!-- Robot eyes -->
+            <circle cx="10" cy="8" r="1" fill="#009bd6"/>
+            <circle cx="14" cy="8" r="1" fill="#009bd6"/>
+            <!-- Robot mouth -->
+            <rect x="10" y="10" width="4" height="1" rx="0.5" fill="#009bd6"/>
+            <!-- Robot antenna -->
+            <circle cx="12" cy="5" r="0.5" fill="white"/>
+            <line x1="12" y1="5" x2="12" y2="6" stroke="white" stroke-width="0.5"/>
+        </svg>
+    </button>
+
+    <!-- Chat Popup -->
+    <div class="chat-popup" id="chatPopup">
+        <div class="chat-header">
+            <h3>🤖 AI Assistant</h3>
+            <button class="chat-close" id="chatClose">×</button>
+        </div>
+        <div class="chat-messages" id="chatMessages">
+        </div>
+        <div class="chat-input">
+            <input type="text" id="chatInput" placeholder="Type your message..." maxlength="500">
+            <button id="chatSend">Send</button>
+        </div>
+    </div>
+
+    <!-- Game Modals -->
+    <!-- Word Scramble Game -->
+    <div class="game-modal" id="wordScrambleModal">
+        <div class="game-header">
+            <h3>🔤 Word Scramble</h3>
+            <button class="game-close" onclick="closeGame('wordScramble')">×</button>
+        </div>
+        <div class="game-content">
+            <div class="game-info">
+                <p>Unscramble the word below:</p>
+                <div class="scrambled-word" id="scrambledWord"></div>
+                <input type="text" id="wordInput" placeholder="Type your answer..." maxlength="20">
+                <button onclick="checkWord()">Check</button>
+                <div class="score-display">Score: <span id="wordScore">0</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Guess the Number Game -->
+    <div class="game-modal" id="guessNumberModal">
+        <div class="game-header">
+            <h3>🔢 Guess the Number</h3>
+            <button class="game-close" onclick="closeGame('guessNumber')">×</button>
+        </div>
+        <div class="game-content">
+            <div class="game-info">
+                <p>Guess a number between 1 and 100:</p>
+                <input type="text" id="numberInput" placeholder="Enter number (1-100)..." pattern="[0-9]*" inputmode="numeric">
+                <button onclick="checkNumber()">Guess</button>
+                <div class="hint" id="numberHint"></div>
+                <div class="score-display">Score: <span id="numberScore">0</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Memory Game -->
+    <div class="game-modal" id="memoryGameModal">
+        <div class="game-header">
+            <h3>🧠 Memory Game</h3>
+            <button class="game-close" onclick="closeGame('memoryGame')">×</button>
+        </div>
+        <div class="game-content">
+            <div class="game-info">
+                <p>Match the pairs by clicking on the cards:</p>
+                <div class="memory-grid" id="memoryGrid"></div>
+                <div class="score-display">Score: <span id="memoryScore">0</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hangman Game -->
+    <div class="game-modal" id="hangmanModal">
+        <div class="game-header">
+            <h3>🎯 Hangman</h3>
+            <button class="game-close" onclick="closeGame('hangman')">×</button>
+        </div>
+        <div class="game-content">
+            <div class="game-info">
+                <p>Guess the word letter by letter:</p>
+                <div class="hangman-word" id="hangmanWord"></div>
+                <div class="hangman-letters" id="hangmanLetters"></div>
+                <div class="score-display">Score: <span id="hangmanScore">0</span></div>
+            </div>
+        </div>
+    </div>
+    <script>
+        // Feedback Form Handler
+        document.getElementById('feedbackForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const formData = new FormData(this);
+            const feedback = {
+                name: formData.get('name') || 'Anonymous',
+                email: formData.get('email') || '',
+                message: formData.get('message'),
+                rating: formData.get('rating') || '0'
+            };
+            
+            // Simulate form submission
+            alert('Thank you for your feedback! We appreciate your input.');
+            this.reset();
+        });
+
+        // Chat Popup Handler
+        const chatbotToggle = document.getElementById('chatbotToggle');
+        const chatPopup = document.getElementById('chatPopup');
+        const chatClose = document.getElementById('chatClose');
+        const chatInput = document.getElementById('chatInput');
+        const chatSend = document.getElementById('chatSend');
+        const chatMessages = document.getElementById('chatMessages');
+
+        // Backend API URL
+        const API_BASE_URL = 'http://localhost:5001';
+
+        // Chat state
+        let currentNode = 'start';
+        let isAssessmentActive = false;
+
+        chatbotToggle.addEventListener('click', function() {
+            chatPopup.style.display = 'block';
+            chatInput.focus();
+            if (chatMessages.children.length === 0) {
+                startChat();
+            }
+        });
+
+        chatClose.addEventListener('click', function() {
+            chatPopup.style.display = 'none';
+        });
+
+        // Close popup when clicking outside
+        chatPopup.addEventListener('click', function(e) {
+            if (e.target === chatPopup) {
+                chatPopup.style.display = 'none';
+            }
+        });
+
+        // Start chat with initial message
+        function startChat() {
+            currentNode = 'start';
+            isAssessmentActive = false;
+            fetchNode('start');
+        }
+
+        // Fetch node from backend
+        async function fetchNode(nodeId, value = null) {
+            try {
+                const url = value !== null 
+                    ? `${API_BASE_URL}/get_node?node=${nodeId}&value=${value}`
+                    : `${API_BASE_URL}/get_node?node=${nodeId}`;
+                
+                const response = await fetch(url);
+                const data = await response.json();
+                
+                if (data.id === 'error') {
+                    addMessage('Sorry, there was an error. Please try again.', 'bot');
+                    return;
+                }
+
+                // Add bot message
+                addMessage(data.text, 'bot');
+
+                // If it's the start node, show assessment options
+                if (nodeId === 'start') {
+                    isAssessmentActive = true;
+                    showAssessmentOptions(data.options);
+                }
+                // If it's a question node, show answer options
+                else if (data.options && data.options.length > 0) {
+                    showAnswerOptions(data.options);
+                }
+                // If it's a result node, show restart option
+                else if (data.id === 'result') {
+                    isAssessmentActive = false;
+                    showRestartOption();
+                }
+
+            } catch (error) {
+                console.error('Error fetching node:', error);
+                addMessage('Sorry, I\'m having trouble connecting. Please check if the backend server is running.', 'bot');
+            }
+        }
+
+        // Show assessment options
+        function showAssessmentOptions(options) {
+            const optionsContainer = document.createElement('div');
+            optionsContainer.className = 'assessment-options';
+            
+            options.forEach(option => {
+                const button = document.createElement('button');
+                button.className = 'option-button';
+                button.textContent = option.text;
+                button.onclick = () => {
+                    currentNode = option.next;
+                    fetchNode(option.next);
+                    optionsContainer.remove();
+                };
+                optionsContainer.appendChild(button);
+            });
+            
+            chatMessages.appendChild(optionsContainer);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+
+        // Show answer options
+        function showAnswerOptions(options) {
+            const optionsContainer = document.createElement('div');
+            optionsContainer.className = 'answer-options';
+            
+            options.forEach(option => {
+                const button = document.createElement('button');
+                button.className = 'option-button';
+                button.textContent = option.text;
+                button.onclick = () => {
+                    currentNode = option.next;
+                    fetchNode(option.next, option.value);
+                    optionsContainer.remove();
+                };
+                optionsContainer.appendChild(button);
+            });
+            
+            chatMessages.appendChild(optionsContainer);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+
+        // Show restart option
+        function showRestartOption() {
+            const restartContainer = document.createElement('div');
+            restartContainer.className = 'restart-options';
+            
+            const button = document.createElement('button');
+            button.className = 'option-button restart-button';
+            button.textContent = '🔄 Take Another Assessment';
+            button.onclick = () => {
+                chatMessages.innerHTML = '';
+                startChat();
+            };
+            
+            restartContainer.appendChild(button);
+            chatMessages.appendChild(restartContainer);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+
+        // Send message function
+        function sendMessage() {
+            const message = chatInput.value.trim();
+            if (!message) return;
+
+            // Add user message
+            addMessage(message, 'user');
+            chatInput.value = '';
+
+            // If assessment is not active, show start message
+            if (!isAssessmentActive) {
+                setTimeout(() => {
+                    addMessage('I\'m here to help you with mental health assessments. Click "Take Assessment" to get started!', 'bot');
+                }, 1000);
+            }
+        }
+
+        chatSend.addEventListener('click', sendMessage);
+        chatInput.addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                sendMessage();
+            }
+        });
+
+        function addMessage(text, sender) {
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `message ${sender}-message`;
+            messageDiv.innerHTML = `<p>${text.replace(/\n/g, '<br>')}</p>`;
+            chatMessages.appendChild(messageDiv);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+
+        // Game Variables
+        let gameScores = {
+            wordScramble: 0,
+            guessNumber: 0,
+            memoryGame: 0,
+            hangman: 0
+        };
+
+        // Word Scramble Game
+        const words = ['PEACE', 'CALM', 'HAPPY', 'LOVE', 'JOY', 'SMILE', 'DREAM', 'HOPE', 'KIND', 'WARM'];
+        let currentWord = '';
+        let scrambledWord = '';
+
+        // Guess Number Game
+        let targetNumber = 0;
+        let guessCount = 0;
+
+        // Memory Game
+        let memoryCards = [];
+        let flippedCards = [];
+        let matchedPairs = 0;
+
+        // Hangman Game
+        const hangmanWords = ['PEACE', 'CALM', 'HAPPY', 'LOVE', 'JOY'];
+        let currentHangmanWord = '';
+        let guessedLetters = [];
+        let wrongGuesses = 0;
+
+        // Game Functions
+        function openGame(gameType) {
+            document.getElementById(gameType + 'Modal').style.display = 'block';
+            
+            switch(gameType) {
+                case 'wordScramble':
+                    startWordScramble();
+                    break;
+                case 'guessNumber':
+                    startGuessNumber();
+                    break;
+                case 'memoryGame':
+                    startMemoryGame();
+                    break;
+                case 'hangman':
+                    startHangman();
+                    break;
+            }
+        }
+
+        function closeGame(gameType) {
+            document.getElementById(gameType + 'Modal').style.display = 'none';
+        }
+
+        // Word Scramble Functions
+        function startWordScramble() {
+            currentWord = words[Math.floor(Math.random() * words.length)];
+            scrambledWord = currentWord.split('').sort(() => Math.random() - 0.5).join('');
+            document.getElementById('scrambledWord').textContent = scrambledWord;
+            document.getElementById('wordInput').value = '';
+        }
+
+        function checkWord() {
+            const userInput = document.getElementById('wordInput').value.toUpperCase();
+            if (userInput === currentWord) {
+                gameScores.wordScramble += 10;
+                document.getElementById('wordScore').textContent = gameScores.wordScramble;
+                setTimeout(() => startWordScramble(), 1000);
+            }
+            document.getElementById('wordInput').value = '';
+        }
+
+        // Guess Number Functions
+        function startGuessNumber() {
+            targetNumber = Math.floor(Math.random() * 100) + 1;
+            guessCount = 0;
+            document.getElementById('numberHint').textContent = '';
+            document.getElementById('numberInput').value = '';
+            
+            // Add Enter key listener for better UX
+            document.getElementById('numberInput').addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') {
+                    checkNumber();
+                }
+            });
+        }
+
+        function checkNumber() {
+            const inputValue = document.getElementById('numberInput').value.trim();
+            const userGuess = parseInt(inputValue);
+            
+            // Validate input
+            if (isNaN(userGuess) || userGuess < 1 || userGuess > 100) {
+                document.getElementById('numberHint').textContent = 'Please enter a valid number between 1 and 100!';
+                return;
+            }
+            
+            guessCount++;
+            
+            if (userGuess === targetNumber) {
+                gameScores.guessNumber += Math.max(1, 11 - guessCount);
+                document.getElementById('numberScore').textContent = gameScores.guessNumber;
+                document.getElementById('numberHint').textContent = 'Great! Starting new game...';
+                setTimeout(() => startGuessNumber(), 2000);
+            } else if (userGuess < targetNumber) {
+                document.getElementById('numberHint').textContent = 'Too low! Try again.';
+            } else {
+                document.getElementById('numberHint').textContent = 'Too high! Try again.';
+            }
+            document.getElementById('numberInput').value = '';
+        }
+
+        // Memory Game Functions
+        function startMemoryGame() {
+            const symbols = ['🌸', '🦋', '🌺', '🦄', '🌈', '⭐', '🌙', '☀️'];
+            memoryCards = [...symbols, ...symbols].sort(() => Math.random() - 0.5);
+            flippedCards = [];
+            matchedPairs = 0;
+            
+            const grid = document.getElementById('memoryGrid');
+            grid.innerHTML = '';
+            
+            memoryCards.forEach((symbol, index) => {
+                const card = document.createElement('div');
+                card.className = 'memory-card';
+                card.dataset.index = index;
+                card.dataset.symbol = symbol;
+                card.textContent = '?';
+                card.onclick = () => flipCard(index);
+                grid.appendChild(card);
+            });
+        }
+
+        function flipCard(index) {
+            const card = document.querySelector(`[data-index="${index}"]`);
+            if (flippedCards.length < 2 && !card.classList.contains('flipped')) {
+                card.textContent = card.dataset.symbol;
+                card.classList.add('flipped');
+                flippedCards.push({index, symbol: card.dataset.symbol});
+                
+                if (flippedCards.length === 2) {
+                    setTimeout(checkMatch, 1000);
+                }
+            }
+        }
+
+        function checkMatch() {
+            const [card1, card2] = flippedCards;
+            if (card1.symbol === card2.symbol) {
+                matchedPairs++;
+                gameScores.memoryGame += 5;
+                document.getElementById('memoryScore').textContent = gameScores.memoryGame;
+                
+                if (matchedPairs === 8) {
+                    setTimeout(() => startMemoryGame(), 2000);
+                }
+            } else {
+                document.querySelector(`[data-index="${card1.index}"]`).textContent = '?';
+                document.querySelector(`[data-index="${card2.index}"]`).textContent = '?';
+                document.querySelector(`[data-index="${card1.index}"]`).classList.remove('flipped');
+                document.querySelector(`[data-index="${card2.index}"]`).classList.remove('flipped');
+            }
+            flippedCards = [];
+        }
+
+        // Hangman Functions
+        function startHangman() {
+            currentHangmanWord = hangmanWords[Math.floor(Math.random() * hangmanWords.length)];
+            guessedLetters = [];
+            wrongGuesses = 0;
+            
+            const wordDisplay = document.getElementById('hangmanWord');
+            wordDisplay.innerHTML = currentHangmanWord.split('').map(() => '_').join(' ');
+            
+            const lettersDisplay = document.getElementById('hangmanLetters');
+            lettersDisplay.innerHTML = '';
+            
+            for (let i = 0; i < 26; i++) {
+                const letter = String.fromCharCode(65 + i);
+                const button = document.createElement('button');
+                button.textContent = letter;
+                button.onclick = () => guessLetter(letter);
+                lettersDisplay.appendChild(button);
+            }
+        }
+
+        function guessLetter(letter) {
+            if (guessedLetters.includes(letter)) return;
+            guessedLetters.push(letter);
+            
+            if (currentHangmanWord.includes(letter)) {
+                const wordDisplay = document.getElementById('hangmanWord');
+                const wordArray = wordDisplay.textContent.split(' ');
+                for (let i = 0; i < currentHangmanWord.length; i++) {
+                    if (currentHangmanWord[i] === letter) {
+                        wordArray[i] = letter;
+                    }
+                }
+                wordDisplay.textContent = wordArray.join(' ');
+                
+                if (!wordDisplay.textContent.includes('_')) {
+                    gameScores.hangman += 10;
+                    document.getElementById('hangmanScore').textContent = gameScores.hangman;
+                    setTimeout(() => startHangman(), 2000);
+                }
+            } else {
+                wrongGuesses++;
+                if (wrongGuesses >= 6) {
+                    setTimeout(() => startHangman(), 2000);
+                }
+            }
+            
+            document.querySelector(`button:contains("${letter}")`)?.setAttribute('disabled', 'true');
+        }
+    </script>
+
+</body>
+</html>
+

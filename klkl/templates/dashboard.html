@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard - MindCare{% endblock %}
+
+{% block content %}
+<div class="dashboard-container">
+    <div class="container">
+        <div class="dashboard-header">
+            <h1>Welcome to Your Dashboard</h1>
+            <p>Manage your appointments and mental health journey</p>
+        </div>
+        
+        <div class="dashboard-grid">
+            <div class="dashboard-card">
+                <div class="card-header">
+                    <i class="fas fa-calendar-check"></i>
+                    <h3>Quick Actions</h3>
+                </div>
+                <div class="card-content">
+                    <a href="{{ url_for('book_online') }}" class="action-btn">
+                        <i class="fas fa-video"></i>
+                        Book Online Session
+                    </a>
+                    <a href="{{ url_for('book_offline') }}" class="action-btn">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Book In-Person Session
+                    </a>
+                </div>
+            </div>
+            
+            <div class="dashboard-card">
+                <div class="card-header">
+                    <i class="fas fa-clock"></i>
+                    <h3>Upcoming Appointments</h3>
+                </div>
+                <div class="card-content">
+                    <div class="appointment-item">
+                        <div class="appointment-info">
+                            <h4>No upcoming appointments</h4>
+                            <p>Book your first session to get started</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="dashboard-card">
+                <div class="card-header">
+                    <i class="fas fa-heart"></i>
+                    <h3>Mental Health Tips</h3>
+                </div>
+                <div class="card-content">
+                    <div class="tip-item">
+                        <i class="fas fa-lightbulb"></i>
+                        <p>Take deep breaths and practice mindfulness daily</p>
+                    </div>
+                    <div class="tip-item">
+                        <i class="fas fa-lightbulb"></i>
+                        <p>Maintain a regular sleep schedule for better mental health</p>
+                    </div>
+                    <div class="tip-item">
+                        <i class="fas fa-lightbulb"></i>
+                        <p>Stay connected with friends and family</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

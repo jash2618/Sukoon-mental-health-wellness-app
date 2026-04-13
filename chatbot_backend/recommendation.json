@@ -1,0 +1,267 @@
+{
+    "PHQ-9": {
+      "Minimal": {
+        "message": "😊 Aap bilkul theek lag rahe hain! Aapke depression ke lakshan minimal ya nahi ke barabar hain.",
+        "tips": [
+          "✅ Healthy lifestyle maintain kijiye (regular exercise, 7-8 ghante ki neend, balanced diet)",
+          "📝 Daily gratitude journal likhiye - har din 3 cheezein likhein jinke liye aap thankful hain",
+          "👥 Social connections banaye rakhiye - dosto aur family ke saath quality time spend karein",
+          "🧘‍♀️ Mindfulness practices try karein - daily 5-10 minute meditation",
+          "🎯 Naye goals set karein - personal development ke liye chhote-chhote targets",
+          "🌞 Morning routine banaiye - early morning walk aur positive affirmations",
+          "📚 Naye skills seekhne ka time nikaliye - online courses ya hobbies",
+          "💪 Physical activities mein participate karein - yoga, dancing, ya sports",
+          "🎵 Music therapy - uplifting music suniye regularly",
+          "🌱 Nature mein time spend karein - parks mein walk ya gardening"
+        ],
+        "resources": [
+          {"title": "Daily Well-being Tips", "link": "https://www.youtube.com/watch?v=VaoV1PrYft4"},
+          {"title": "Gratitude Journal Guide", "link": "https://positivepsychology.com/gratitude-journal/"},
+          {"title": "Mindfulness for Beginners", "link": "https://www.headspace.com/mindfulness"},
+          {"title": "Healthy Sleep Guide", "link": "https://www.sleepfoundation.org/"},
+          {"title": "Exercise Benefits", "link": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/exercise/art-20048389"}
+        ]
+      },
+      "Mild": {
+        "message": "😌 Mild depression symptoms detected. Yeh common hai aur manageable hai.",
+        "tips": [
+          "🫁 Deep breathing practice karein (4-7-8 technique: inhale 4 sec, hold 7 sec, exhale 8 sec)",
+          "🚶‍♀️ Morning walks ya light yoga try karein - daily 20-30 minutes",
+          "🎧 Relaxing music suniye aur self-care activities karein",
+          "☕ Caffeine aur alcohol kam karein - yeh mood swings badha sakte hain",
+          "📱 Screen time limit karein - bedtime se 1 ghanta pehle electronic devices band karein",
+          "💬 Kisi trusted friend ya family member se baat karein apne feelings ke baare mein",
+          "🎨 Creative activities try karein - painting, writing, cooking",
+          "🌙 Sleep schedule banaiye - har din same time par soyein aur uthen",
+          "🥗 Nutrition par dhyan de - omega-3 rich foods (fish, nuts) include karein",
+          "📖 Positive psychology books padhein - 'The Power of Now' ya 'Man's Search for Meaning'"
+        ],
+        "resources": [
+          {"title": "Guided Breathing Exercise", "link": "https://www.youtube.com/watch?v=SEfs5TJZ6Nk"},
+          {"title": "4-7-8 Breathing Method", "link": "https://www.drweil.com/videos-features/videos/breathing-exercises-4-7-8-breath/"},
+          {"title": "Light Yoga for Beginners", "link": "https://www.youtube.com/watch?v=v7AYKMP6rOE"},
+          {"title": "Mood Foods Guide", "link": "https://www.healthline.com/nutrition/mood-food"},
+          {"title": "Digital Detox Guide", "link": "https://www.helpguide.org/articles/anxiety/coping-with-digital-stress.htm"}
+        ]
+      },
+      "Moderate": {
+        "message": "⚠️ Moderate depression symptoms detected. Professional support ki salah di jaati hai.",
+        "tips": [
+          "🎯 Grounding techniques use karein (5-4-3-2-1 method: 5 cheezein dekhein, 4 chhuein, 3 sunen, 2 soonghein, 1 taste karein)",
+          "🧘‍♂️ Mindfulness meditation 10-15 min daily try karein",
+          "📋 Daily routine structure karein - meals, exercise, work, relaxation ka schedule",
+          "🤝 Support groups mein join karein - online communities ya local groups",
+          "🏃‍♀️ Regular exercise routine banaiye - walking, jogging, ya gym",
+          "💊 Professional consultation consider karein - counselor ya therapist se baat karein",
+          "🌅 Light therapy try karein - morning mein sunlight exposure",
+          "📝 Thought diary maintain karein - negative thoughts ko track aur challenge karein",
+          "🎭 Stress management techniques seekhein - progressive muscle relaxation",
+          "🥦 Anti-inflammatory diet follow karein - fruits, vegetables, whole grains"
+        ],
+        "resources": [
+          {"title": "Grounding Techniques Video", "link": "https://www.youtube.com/watch?v=30VMIEmA114"},
+          {"title": "Mindfulness Practice", "link": "https://www.youtube.com/watch?v=inpok4MKVLM"},
+          {"title": "5-4-3-2-1 Grounding Exercise", "link": "https://www.therapistaid.com/worksheets/grounding-techniques"},
+          {"title": "Depression Support Groups", "link": "https://www.7cups.com/"},
+          {"title": "Progressive Muscle Relaxation", "link": "https://www.youtube.com/watch?v=ihO02wUzgkc"}
+        ]
+      },
+      "Severe": {
+        "message": "🚨 Severe depression symptoms detected. Turant professional help ki zarurat hai.",
+        "tips": [
+          "📞 Turant professional help lein - psychiatrist ya mental health professional se consult karein",
+          "🏥 Crisis intervention services contact karein - emergency helplines",
+          "👥 Family aur friends ko inform karein - support system activate karein",
+          "💊 Medication compliance maintain karein (agar prescribed hai)",
+          "🏠 Safe environment ensure karein - crisis plan banaiye",
+          "📱 24/7 support lines par available rahen",
+          "🛏️ Rest aur recovery par focus karein - overexertion se bachein",
+          "📋 Treatment plan follow karein - therapy sessions regularly attend karein",
+          "🎯 Small, achievable goals set karein - daily routine rebuild karein",
+          "🤗 Self-compassion practice karein - apne aap ko kindness se treat karein"
+        ],
+        "resources": [
+          {"title": "Book Appointment with Counselor", "link": "https://yourproject.com/psychiatrist"},
+          {"title": "India Mental Health Helpline", "link": "tel:9152987821"},
+          {"title": "Crisis Support International", "link": "https://www.befrienders.org/"},
+          {"title": "Emergency Mental Health Guide", "link": "https://www.nimh.nih.gov/health/find-help"},
+          {"title": "Suicide Prevention Lifeline", "link": "tel:988"}
+        ]
+      }
+    },
+
+    "GAD-7": {
+      "Minimal": {
+        "message": "🙂 Aapki anxiety minimal hai. Yeh normal stress response hai.",
+        "tips": [
+          "✅ Normal routine maintain kijiye - balance ka dhyan rakhein",
+          "🧘‍♀️ Daily relaxation activities karein - reading, music, light exercise",
+          "🫁 Breathing exercises practice karein - preventive measure ke liye",
+          "😴 Sleep hygiene maintain karein - consistent sleep schedule",
+          "🥗 Balanced diet follow karein - gut health anxiety ko affect karta hai",
+          "🚶‍♂️ Regular physical activity - endorphins release karta hai",
+          "📱 Digital boundaries set karein - news aur social media limit karein",
+          "🎯 Time management skills improve karein - priorities clear rakhein",
+          "👥 Social support maintain karein - relationships nurture karein",
+          "🌱 Stress-hardy habits develop karein - resilience building"
+        ],
+        "resources": [
+          {"title": "Anxiety Management Tips", "link": "https://www.anxiety.org/what-is-anxiety"},
+          {"title": "Relaxation Techniques", "link": "https://www.helpguide.org/articles/anxiety/relaxation-techniques-for-stress-relief.htm"},
+          {"title": "Sleep Hygiene Guide", "link": "https://www.sleepfoundation.org/sleep-hygiene"}
+        ]
+      },
+      "Mild": {
+        "message": "😌 Mild anxiety detected. Early intervention se yeh manage ho sakta hai.",
+        "tips": [
+          "🫁 Box breathing technique try karein (inhale 4, hold 4, exhale 4, hold 4)",
+          "📝 Stress diary maintain karein - triggers identify karein",
+          "🚶‍♀️ Daily stretching or yoga kijiye - body tension release karein",
+          "🎵 Calming music ya nature sounds suniye",
+          "☕ Stimulants kam karein - coffee, energy drinks limit karein",
+          "🧘‍♂️ Grounding exercises practice karein - present moment mein rahen",
+          "📚 Anxiety management books padhein - 'The Anxiety Toolkit' ya 'Dare'",
+          "🌅 Morning sunlight exposure - natural mood booster",
+          "💬 Support system develop karein - trusted people se baat karein",
+          "🎯 Cognitive behavioral techniques seekhein - thought patterns change karein"
+        ],
+        "resources": [
+          {"title": "Box Breathing Exercise", "link": "https://www.youtube.com/watch?v=tEmt1Znux58"},
+          {"title": "Stress Diary Template", "link": "https://www.therapistaid.com/worksheets/anxiety-thought-diary"},
+          {"title": "Gentle Yoga for Anxiety", "link": "https://www.youtube.com/watch?v=XrebZ1rwFpE"},
+          {"title": "Anxiety Self-Help Books", "link": "https://www.helpguide.org/articles/anxiety/anxiety-self-help.htm"}
+        ]
+      },
+      "Moderate": {
+        "message": "⚠️ Moderate anxiety detected. Professional guidance ki salah di jaati hai.",
+        "tips": [
+          "🎯 Guided grounding exercises use karein - professional audio/video guides",
+          "📋 Stress reduction ke liye comprehensive plan banaiye",
+          "🧘‍♀️ Mindfulness-based stress reduction (MBSR) techniques seekhein",
+          "🏃‍♂️ Exercise routine establish karein - anxiety reduction ke liye",
+          "💊 Professional consultation consider karein - therapist se baat karein",
+          "🌙 Sleep quality improve karein - anxiety sleep cycle affect karta hai",
+          "📝 Cognitive restructuring practice karein - negative thoughts challenge karein",
+          "👥 Group therapy consider karein - shared experiences helpful hote hain",
+          "🎭 Progressive muscle relaxation master karein",
+          "🥦 Anxiety-reducing foods include karein - magnesium rich foods"
+        ],
+        "resources": [
+          {"title": "Guided Meditation for Anxiety", "link": "https://www.youtube.com/watch?v=O-6f5wQXSu8"},
+          {"title": "MBSR Course", "link": "https://palousemindfulness.com/"},
+          {"title": "Progressive Muscle Relaxation", "link": "https://www.youtube.com/watch?v=ihO02wUzgkc"},
+          {"title": "Anxiety Support Communities", "link": "https://www.anxietysupport.org/"}
+        ]
+      },
+      "Severe": {
+        "message": "🚨 Severe anxiety detected. Turant professional intervention ki zarurat hai.",
+        "tips": [
+          "📞 Immediate professional help lein - psychiatrist ya crisis center",
+          "🏥 Emergency services contact karein - panic attacks ke liye",
+          "👥 Support person designate karein - crisis mein help ke liye",
+          "💊 Treatment plan follow karein - medication aur therapy",
+          "🛏️ Rest priority dein - anxiety episodes ke baad recovery time",
+          "📱 Crisis resources available rakhein - helpline numbers save karein",
+          "🎯 Coping strategies develop karein - professional guidance mein",
+          "🤗 Self-care routine maintain karein - basic needs par focus",
+          "📋 Safety plan banaiye - triggers aur coping mechanisms",
+          "🌅 Daily structure maintain karein - routine anxiety kam karta hai"
+        ],
+        "resources": [
+          {"title": "Book Psychiatrist Appointment", "link": "https://yourproject.com/psychiatrist"},
+          {"title": "India Mental Health Helpline", "link": "tel:9152987821"},
+          {"title": "International Crisis Lines", "link": "https://www.befrienders.org/"},
+          {"title": "Panic Attack Help", "link": "https://www.helpguide.org/articles/anxiety/panic-attacks-and-panic-disorders.htm"},
+          {"title": "Anxiety Crisis Guide", "link": "https://www.nimh.nih.gov/health/publications/panic-disorder-when-fear-overwhelms"}
+        ]
+      }
+    },
+
+    "SWLS": {
+      "Dissatisfied": {
+        "message": "🙁 Aapki life satisfaction low hai. Yeh temporary ho sakta hai aur improve kiya ja sakta hai.",
+        "tips": [
+          "📝 Self-reflection journal maintain karein - apni values aur goals explore karein",
+          "🎯 SMART goals set karein - specific, measurable, achievable targets",
+          "👥 Relationships improve karein - meaningful connections banaiye",
+          "🧘‍♀️ Mindfulness practices start karein - present moment awareness",
+          "🎨 Naye hobbies explore karein - creativity aur fulfillment ke liye",
+          "💪 Personal strengths identify karein - apni achievements celebrate karein",
+          "🌅 Daily gratitude practice karein - 3 cheezein roz likhein",
+          "🏃‍♂️ Physical activities start karein - endorphins mood boost karte hain",
+          "📚 Personal development books padhein - growth mindset develop karein",
+          "🤝 Community involvement consider karein - volunteering ya social activities"
+        ],
+        "resources": [
+          {"title": "Life Satisfaction Assessment", "link": "https://www.authentichappiness.sas.upenn.edu/"},
+          {"title": "Goal Setting Guide", "link": "https://www.mindtools.com/page6.html"},
+          {"title": "Gratitude Meditation", "link": "https://www.youtube.com/watch?v=WPPPFqsECz0"},
+          {"title": "Personal Development Resources", "link": "https://www.coursera.org/"},
+          {"title": "Community Service Opportunities", "link": "https://www.volunteermatch.org/"}
+        ]
+      },
+      "Neutral": {
+        "message": "😐 Aapki life satisfaction moderate hai. Yeh improve hone ka potential rakhti hai.",
+        "tips": [
+          "🔄 Small positive lifestyle changes laiye - incremental improvements",
+          "🚶‍♀️ Daily walk or mindful eating try karein - simple pleasures",
+          "💬 Social connections strengthen karein - quality time spend karein",
+          "🎯 Career satisfaction evaluate karein - work-life balance check karein",
+          "🌱 Personal growth activities start karein - learning aur development",
+          "😊 Positive psychology techniques use karein - strengths focus",
+          "🏠 Living environment improve karein - comfort aur aesthetics",
+          "💰 Financial wellness assess karein - stress factors identify karein",
+          "🧘‍♂️ Relaxation techniques learn karein - stress management",
+          "👥 Support network expand karein - new relationships build karein"
+        ],
+        "resources": [
+          {"title": "Life Balance Assessment", "link": "https://www.mindtools.com/pages/main/newMN_LDR.htm"},
+          {"title": "Work-Life Balance Tips", "link": "https://www.helpguide.org/articles/work/work-life-balance.htm"},
+          {"title": "Financial Wellness Guide", "link": "https://www.nerdwallet.com/article/finance/financial-wellness"},
+          {"title": "Positive Psychology Center", "link": "https://ppc.sas.upenn.edu/"}
+        ]
+      },
+      "Satisfied": {
+        "message": "😊 Aapki life satisfaction achchi hai! Aap sahi direction mein jaa rahe hain.",
+        "tips": [
+          "✅ Positive habits continue rakhiye - consistency key hai",
+          "👥 Friends aur family ke saath zyada time spend karein - relationships nurture karein",
+          "🎯 Long-term goals work karein - future planning",
+          "🧘‍♀️ Advanced wellness practices explore karein - deeper fulfillment",
+          "🌟 Personal legacy consider karein - meaningful impact",
+          "💡 Knowledge sharing start karein - others ko help karein",
+          "🎨 Creative expression develop karein - artistic pursuits",
+          "🏆 Achievement celebrate karein - milestones recognize karein",
+          "🌍 Broader perspective develop karein - gratitude aur compassion",
+          "📈 Continuous growth mindset maintain karein - lifelong learning"
+        ],
+        "resources": [
+          {"title": "Advanced Life Satisfaction Strategies", "link": "https://www.psychologytoday.com/us/blog/living-single/201909/11-ways-increase-life-satisfaction"},
+          {"title": "Positive Psychology Exercises", "link": "https://positivepsychology.com/positive-psychology-exercises/"},
+          {"title": "Meaning and Purpose Guide", "link": "https://www.viktorfrankl.org/"},
+          {"title": "Wellness and Growth Resources", "link": "https://www.greatergood.berkeley.edu/"}
+        ]
+      },
+      "Highly Satisfied": {
+        "message": "🌟 Aapki life satisfaction bohot achchi hai! Aap inspiration ban sakte hain dusro ke liye.",
+        "tips": [
+          "🌟 Apna positive attitude dusro ke saath share karein - mentorship",
+          "🤝 Community ya volunteer work mein participate karein - giving back",
+          "🎯 Leadership roles consider karein - positive influence",
+          "📚 Advanced personal development pursue karein - mastery level",
+          "🌍 Social impact projects start karein - meaningful change",
+          "💫 Wisdom sharing - experiences dusro ko batana",
+          "🎨 Creative mastery develop karein - artistic excellence",
+          "🏆 Legacy building - long-term positive impact",
+          "🧘‍♂️ Spiritual growth explore karein - deeper meaning",
+          "🌱 Others ko empower karein - coaching aur support"
+        ],
+        "resources": [
+          {"title": "Life Purpose and Meaning", "link": "https://www.psychologytoday.com/us/blog/the-new-resilience/201702/what-makes-life-meaningful"},
+          {"title": "Volunteer Opportunities", "link": "https://www.volunteermatch.org/"},
+          {"title": "Leadership Development", "link": "https://www.coursera.org/learn/leadership-development"},
+          {"title": "Positive Impact Guide", "link": "https://www.greatergood.berkeley.edu/article/item/how_to_find_your_purpose_in_life"}
+        ]
+      }
+    }
+  }

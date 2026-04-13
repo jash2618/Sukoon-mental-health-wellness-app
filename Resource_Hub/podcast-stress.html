@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stress Podcasts - SUKOON</title>
+  <link href="https://fonts.googleapis.com/css?family=Inter:400,600,700&display=swap" rel="stylesheet" />
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: 'Inter', sans-serif;
+      color: #e2e8f0;
+      position: relative;
+      overflow-x: hidden;
+      background: url('background.jpg') center center / cover no-repeat fixed;
+    }
+    #overlay {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100vw;
+      height: 100vh;
+      background-color: rgba(0,0,0,0.35);
+      backdrop-filter: blur(4px);
+      z-index: -1;
+    }
+    header {
+      padding: 1rem;
+      text-align: center;
+    }
+    header h1 {
+      color: #fff;
+      font-weight: 700;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.8);
+      margin: 2rem 0 1rem;
+    }
+    main.hub-main {
+      max-width: 900px;
+      margin: 0 auto 2rem auto;
+      padding: 1rem;
+      color: #f0f9ff;
+    }
+    .podcast-card {
+      background: rgba(255,255,255,0.1);
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+      padding: 1rem 1.5rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      gap: 1.5rem;
+      align-items: flex-start;
+      transition: background-color 0.3s ease;
+    }
+    .podcast-card:hover {
+      background: rgba(255,255,255,0.15);
+    }
+    .iframe-container {
+      position: relative;
+      flex: 0 0 480px;
+      height: 270px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+      background: black;
+    }
+    .iframe-container iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+    .podcast-info {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-width: 0;
+    }
+    .podcast-title {
+      font-weight: 700;
+      font-size: 1.25rem;
+      margin-bottom: 0.5rem;
+      color: #0055ff;
+      text-shadow: 0 1px 3px rgba(248, 245, 245, 0.8);
+      overflow-wrap: break-word;
+    }
+    .podcast-desc {
+      font-size: 1rem;
+      line-height: 1.4;
+      max-height: 6em;
+      overflow: auto;
+      color: #00bfff;
+      text-shadow: 0 1px 2px rgba(255, 253, 253, 0.6);
+      padding-right: 0.3rem;
+      overflow-wrap: break-word;
+    }
+    .back-link {
+      display: inline-block;
+      margin-top: 2rem;
+      font-weight: 600;
+      color: #0ea5e9;
+      text-decoration: none;
+      border: 2px solid #0ea5e9;
+      padding: 0.5rem 1.2rem;
+      border-radius: 14px;
+      transition: background-color 0.2s, color 0.2s;
+    }
+    .back-link:hover {
+      background-color: #0ea5e9;
+      color: white;
+    }
+    @media (max-width: 768px) {
+      .podcast-card {
+        flex-direction: column;
+        max-width: 100%;
+        padding: 1rem;
+      }
+      .iframe-container {
+        flex: unset;
+        height: auto;
+        padding-bottom: 56.25%;
+        position: relative;
+      }
+      .iframe-container iframe {
+        position: absolute;
+        top: 0; left: 0;
+        width: 100%;
+        height: 100%;
+      }
+      .podcast-info {
+        min-width: auto;
+        margin-top: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="overlay"></div>
+
+  <header>
+    <h1>Podcasts for Stress</h1>
+  </header>
+  <main class="hub-main">
+
+    <div class="podcast-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/sMuheiO3E-U" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="podcast-info">
+        <div class="podcast-title">Stress Causes Cancer? - Early Signs, Trauma Healing & Food | Dr Tarang Krishna | FO 380 Raj Shamani</div>
+        <div class="podcast-desc">This video is intended solely for educational purposes and opinions shared by the guest are his personal views. We do not intent to defame or harm any person/ brand/ product/ country/ profession mentioned in the video. Our goal is to provide information to help audience make informed choices.</div>
+      </div>
+    </div>
+
+    <div class="podcast-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/9EqrUK7ghho" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="podcast-info">
+        <div class="podcast-title">The Stress Expert: Your Brain is Like a Phone Battery! (9 Ways to Instantly Recharge)</div>
+        <div class="podcast-desc">Did you know our minds are like phone batteries that need regular recharging to avoid burnout? Drawing from extensive experience and research, Author and Calm CEO David Ko shares why 61% of people are told to just "get over" stress and offers a groundbreaking way to check in with yourself and others. Learn 9 science-backed practices to recharge your mental battery and discover the surprising difference between good and bad stress that could transform your daily life.</div>
+      </div>
+    </div>
+
+    <div class="podcast-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/qUz93CyNIz0" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="podcast-info">
+        <div class="podcast-title">Tools for Managing Stress & Anxiety | Huberman Lab Essentials</div>
+        <div class="podcast-desc">In this Huberman Lab Essentials episode, I explain strategies for managing stress, both in the short and long term, to enhance overall well-being.
+
+I explain how the mind and body respond to stress and how acute stress has immune-boosting benefits. I discuss science-supported tools and supplements to better manage stress in real time and protocols for raising one's stress threshold to build resilience to life’s inevitable challenges. I also describe practices to reduce chronic stress and maintain a balanced, healthy life.</div>
+      </div>
+    </div>
+
+    <div class="podcast-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/M9MZKKLc-wQ" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="podcast-info">
+        <div class="podcast-title">Sadhguru's Advice on Stress, Anxiety and Depression</div>
+        <div class="podcast-desc">Excerpt from This Past Weekend w/ Theo Von #542 | Sadhguru.</div>
+      </div>
+    </div>
+
+    <div class="podcast-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/NKyyF9MQXn4" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="podcast-info">
+        <div class="podcast-title">#1 Neuroscientist: Truth About Laziness, Discipline, Exercise, Stress & Journaling | Andrew Huberman</div>
+        <div class="podcast-desc">At one point or another, we’ve all felt stuck in a rut with feelings of laziness and fear. During these times it can be really hard to take a step back and wonder what’s happening in the body, as opposed to just the mind, but it’s the link between the two that can push us through it.</div>
+      </div>
+    </div>
+
+    <a href="podcast.html" class="back-link">Back to Podcast Categories</a>
+  </main>
+</body>
+</html>

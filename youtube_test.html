@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Video Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .video-container {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .video-title {
+            color: #333;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+        iframe {
+            width: 100%;
+            height: 300px;
+            border-radius: 8px;
+        }
+        .test-button {
+            background: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 10px 5px;
+        }
+        .test-button:hover {
+            background: #0056b3;
+        }
+        .status {
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        .success {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        .error {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+    </style>
+</head>
+<body>
+    <h1>YouTube Video Embedding Test</h1>
+
+    <div class="status success">
+        ✅ Backend server is running on port 5003
+    </div>
+
+    <div class="video-container">
+        <h3 class="video-title">Test Video 1: 5-4-3-2-1 Senses Exercise</h3>
+        <iframe src="https://www.youtube.com/embed/30VMIEmA114?autoplay=0&rel=0&modestbranding=1"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+        </iframe>
+        <p style="margin-top: 10px; color: #666; font-size: 0.9rem;">
+            If this video loads and plays, then YouTube embedding is working correctly.
+        </p>
+    </div>
+
+    <div class="video-container">
+        <h3 class="video-title">Test Video 2: Alphabet Game</h3>
+        <iframe src="https://www.youtube.com/embed/4Rhx9G-sM50?autoplay=0&rel=0&modestbranding=1"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+        </iframe>
+    </div>
+
+    <div class="video-container">
+        <h3 class="video-title">Test Video 3: Deep Breathing</h3>
+        <iframe src="https://www.youtube.com/embed/uNeoLT1axSI?autoplay=0&rel=0&modestbranding=1"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+        </iframe>
+    </div>
+
+    <div style="margin-top: 30px; padding: 20px; background: white; border-radius: 10px;">
+        <h3>Instructions:</h3>
+        <ol>
+            <li>Each video should load and be playable</li>
+            <li>Click the play button to start any video</li>
+            <li>Videos should have minimal YouTube branding</li>
+            <li>No autoplay should occur</li>
+        </ol>
+        <p><strong>If videos don't load:</strong> Check your internet connection and make sure YouTube is not blocked.</p>
+
+        <h3>Testing the Panic Page:</h3>
+        <ol>
+            <li>Open panic.html in your browser</li>
+            <li>Click "Start Panic Support Session"</li>
+            <li>You should see grounding techniques with YouTube videos</li>
+            <li>Click "Continue to Next Step" after watching each video</li>
+        </ol>
+    </div>
+
+    <div style="margin-top: 20px; text-align: center;">
+        <button class="test-button" onclick="window.location.href='panic.html'">
+            🆘 Test Panic Page
+        </button>
+        <button class="test-button" onclick="window.location.href='home.html'">
+            🏠 Go to Home
+        </button>
+    </div>
+
+</body>
+</html>

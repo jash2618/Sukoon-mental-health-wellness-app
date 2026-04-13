@@ -1,0 +1,275 @@
+{
+  "start": {
+    "id": "start",
+    "text": "👋 Hi! I’m your support assistant. Which self-assessment would you like to take?",
+    "options": [
+      {"text": "📝 PHQ-9 (Depression Screening)", "next": "phq_q1"},
+      {"text": "😟 GAD-7 (Anxiety Screening)", "next": "gad_q1"},
+      {"text": "😊 SWLS (Life Satisfaction)", "next": "swls_q1"}
+    ]
+  },
+
+  "phq_q1": {
+    "id": "phq_q1",
+    "text": "1. Little interest or pleasure in doing things?",
+    "options": [
+      {"text": "0 - Not at all", "next": "phq_q2", "value": 0},
+      {"text": "1 - Several days", "next": "phq_q2", "value": 1},
+      {"text": "2 - More than half the days", "next": "phq_q2", "value": 2},
+      {"text": "3 - Nearly every day", "next": "phq_q2", "value": 3}
+    ]
+  },
+
+  "phq_q2": {
+    "id": "phq_q2",
+    "text": "2. Feeling down, depressed, or hopeless?",
+    "options": [
+      {"text": "0 - Not at all", "next": "phq_q3", "value": 0},
+      {"text": "1 - Several days", "next": "phq_q3", "value": 1},
+      {"text": "2 - More than half the days", "next": "phq_q3", "value": 2},
+      {"text": "3 - Nearly every day", "next": "phq_q3", "value": 3}
+    ]
+  },
+
+  "phq_q3": {
+    "id": "phq_q3",
+    "text": "3. Trouble falling or staying asleep, or sleeping too much?",
+    "options": [
+      {"text": "0 - Not at all", "next": "phq_q4", "value": 0},
+      {"text": "1 - Several days", "next": "phq_q4", "value": 1},
+      {"text": "2 - More than half the days", "next": "phq_q4", "value": 2},
+      {"text": "3 - Nearly every day", "next": "phq_q4", "value": 3}
+    ]
+  },
+
+  "phq_q4": {
+    "id": "phq_q4",
+    "text": "4. Feeling tired or having little energy?",
+    "options": [
+      {"text": "0 - Not at all", "next": "phq_q5", "value": 0},
+      {"text": "1 - Several days", "next": "phq_q5", "value": 1},
+      {"text": "2 - More than half the days", "next": "phq_q5", "value": 2},
+      {"text": "3 - Nearly every day", "next": "phq_q5", "value": 3}
+    ]
+  },
+
+  "phq_q5": {
+    "id": "phq_q5",
+    "text": "5. Poor appetite or overeating?",
+    "options": [
+      {"text": "0 - Not at all", "next": "phq_q6", "value": 0},
+      {"text": "1 - Several days", "next": "phq_q6", "value": 1},
+      {"text": "2 - More than half the days", "next": "phq_q6", "value": 2},
+      {"text": "3 - Nearly every day", "next": "phq_q6", "value": 3}
+    ]
+  },
+
+  "phq_q6": {
+    "id": "phq_q6",
+    "text": "6. Feeling bad about yourself — or that you are a failure or have let yourself or your family down?",
+    "options": [
+      {"text": "0 - Not at all", "next": "phq_q7", "value": 0},
+      {"text": "1 - Several days", "next": "phq_q7", "value": 1},
+      {"text": "2 - More than half the days", "next": "phq_q7", "value": 2},
+      {"text": "3 - Nearly every day", "next": "phq_q7", "value": 3}
+    ]
+  },
+
+  "phq_q7": {
+    "id": "phq_q7",
+    "text": "7. Trouble concentrating on things, such as reading the newspaper or watching television?",
+    "options": [
+      {"text": "0 - Not at all", "next": "phq_q8", "value": 0},
+      {"text": "1 - Several days", "next": "phq_q8", "value": 1},
+      {"text": "2 - More than half the days", "next": "phq_q8", "value": 2},
+      {"text": "3 - Nearly every day", "next": "phq_q8", "value": 3}
+    ]
+  },
+
+  "phq_q8": {
+    "id": "phq_q8",
+    "text": "8. Moving or speaking so slowly that other people could have noticed? Or being fidgety/restless?",
+    "options": [
+      {"text": "0 - Not at all", "next": "phq_q9", "value": 0},
+      {"text": "1 - Several days", "next": "phq_q9", "value": 1},
+      {"text": "2 - More than half the days", "next": "phq_q9", "value": 2},
+      {"text": "3 - Nearly every day", "next": "phq_q9", "value": 3}
+    ]
+  },
+
+  "phq_q9": {
+    "id": "phq_q9",
+    "text": "9. Thoughts that you would be better off dead, or thoughts of hurting yourself?",
+    "options": [
+      {"text": "0 - Not at all", "next": "end_phq", "value": 0},
+      {"text": "1 - Several days", "next": "end_phq", "value": 1},
+      {"text": "2 - More than half the days", "next": "end_phq", "value": 2},
+      {"text": "3 - Nearly every day", "next": "end_phq", "value": 3}
+    ]
+  },
+
+  "end_phq": {
+    "id": "end_phq",
+    "text": "✅ Thank you for completing PHQ-9. Calculating your results...",
+    "options": []
+  },
+
+  "gad_q1": {
+    "id": "gad_q1",
+    "text": "1. Feeling nervous, anxious, or on edge?",
+    "options": [
+      {"text": "0 - Not at all", "next": "gad_q2", "value": 0},
+      {"text": "1 - Several days", "next": "gad_q2", "value": 1},
+      {"text": "2 - Over half the days", "next": "gad_q2", "value": 2},
+      {"text": "3 - Nearly every day", "next": "gad_q2", "value": 3}
+    ]
+  },
+
+  "gad_q2": {
+    "id": "gad_q2",
+    "text": "2. Not being able to stop or control worrying?",
+    "options": [
+      {"text": "0 - Not at all", "next": "gad_q3", "value": 0},
+      {"text": "1 - Several days", "next": "gad_q3", "value": 1},
+      {"text": "2 - Over half the days", "next": "gad_q3", "value": 2},
+      {"text": "3 - Nearly every day", "next": "gad_q3", "value": 3}
+    ]
+  },
+
+  "gad_q3": {
+    "id": "gad_q3",
+    "text": "3. Worrying too much about different things?",
+    "options": [
+      {"text": "0 - Not at all", "next": "gad_q4", "value": 0},
+      {"text": "1 - Several days", "next": "gad_q4", "value": 1},
+      {"text": "2 - Over half the days", "next": "gad_q4", "value": 2},
+      {"text": "3 - Nearly every day", "next": "gad_q4", "value": 3}
+    ]
+  },
+
+  "gad_q4": {
+    "id": "gad_q4",
+    "text": "4. Trouble relaxing?",
+    "options": [
+      {"text": "0 - Not at all", "next": "gad_q5", "value": 0},
+      {"text": "1 - Several days", "next": "gad_q5", "value": 1},
+      {"text": "2 - Over half the days", "next": "gad_q5", "value": 2},
+      {"text": "3 - Nearly every day", "next": "gad_q5", "value": 3}
+    ]
+  },
+
+  "gad_q5": {
+    "id": "gad_q5",
+    "text": "5. Being so restless that it is hard to sit still?",
+    "options": [
+      {"text": "0 - Not at all", "next": "gad_q6", "value": 0},
+      {"text": "1 - Several days", "next": "gad_q6", "value": 1},
+      {"text": "2 - Over half the days", "next": "gad_q6", "value": 2},
+      {"text": "3 - Nearly every day", "next": "gad_q6", "value": 3}
+    ]
+  },
+
+  "gad_q6": {
+    "id": "gad_q6",
+    "text": "6. Becoming easily annoyed or irritable?",
+    "options": [
+      {"text": "0 - Not at all", "next": "gad_q7", "value": 0},
+      {"text": "1 - Several days", "next": "gad_q7", "value": 1},
+      {"text": "2 - Over half the days", "next": "gad_q7", "value": 2},
+      {"text": "3 - Nearly every day", "next": "gad_q7", "value": 3}
+    ]
+  },
+
+  "gad_q7": {
+    "id": "gad_q7",
+    "text": "7. Feeling afraid as if something awful might happen?",
+    "options": [
+      {"text": "0 - Not at all", "next": "end_gad", "value": 0},
+      {"text": "1 - Several days", "next": "end_gad", "value": 1},
+      {"text": "2 - Over half the days", "next": "end_gad", "value": 2},
+      {"text": "3 - Nearly every day", "next": "end_gad", "value": 3}
+    ]
+  },
+
+  "end_gad": {
+    "id": "end_gad",
+    "text": "✅ Thank you for completing GAD-7. Calculating your results...",
+    "options": []
+  },
+
+  "swls_q1": {
+    "id": "swls_q1",
+    "text": "1. In most ways my life is close to my ideal.",
+    "options": [
+      {"text": "1 - Strongly disagree", "next": "swls_q2", "value": 1},
+      {"text": "2 - Disagree", "next": "swls_q2", "value": 2},
+      {"text": "3 - Slightly disagree", "next": "swls_q2", "value": 3},
+      {"text": "4 - Neither agree nor disagree", "next": "swls_q2", "value": 4},
+      {"text": "5 - Slightly agree", "next": "swls_q2", "value": 5},
+      {"text": "6 - Agree", "next": "swls_q2", "value": 6},
+      {"text": "7 - Strongly agree", "next": "swls_q2", "value": 7}
+    ]
+  },
+
+  "swls_q2": {
+    "id": "swls_q2",
+    "text": "2. The conditions of my life are excellent.",
+    "options": [
+      {"text": "1 - Strongly disagree", "next": "swls_q3", "value": 1},
+      {"text": "2 - Disagree", "next": "swls_q3", "value": 2},
+      {"text": "3 - Slightly disagree", "next": "swls_q3", "value": 3},
+      {"text": "4 - Neither agree nor disagree", "next": "swls_q3", "value": 4},
+      {"text": "5 - Slightly agree", "next": "swls_q3", "value": 5},
+      {"text": "6 - Agree", "next": "swls_q3", "value": 6},
+      {"text": "7 - Strongly agree", "next": "swls_q3", "value": 7}
+    ]
+  },
+
+  "swls_q3": {
+    "id": "swls_q3",
+    "text": "3. I am satisfied with my life.",
+    "options": [
+      {"text": "1 - Strongly disagree", "next": "swls_q4", "value": 1},
+      {"text": "2 - Disagree", "next": "swls_q4", "value": 2},
+      {"text": "3 - Slightly disagree", "next": "swls_q4", "value": 3},
+      {"text": "4 - Neither agree nor disagree", "next": "swls_q4", "value": 4},
+      {"text": "5 - Slightly agree", "next": "swls_q4", "value": 5},
+      {"text": "6 - Agree", "next": "swls_q4", "value": 6},
+      {"text": "7 - Strongly agree", "next": "swls_q4", "value": 7}
+    ]
+  },
+
+  "swls_q4": {
+    "id": "swls_q4",
+    "text": "4. So far I have gotten the important things I want in life.",
+    "options": [
+      {"text": "1 - Strongly disagree", "next": "swls_q5", "value": 1},
+      {"text": "2 - Disagree", "next": "swls_q5", "value": 2},
+      {"text": "3 - Slightly disagree", "next": "swls_q5", "value": 3},
+      {"text": "4 - Neither agree nor disagree", "next": "swls_q5", "value": 4},
+      {"text": "5 - Slightly agree", "next": "swls_q5", "value": 5},
+      {"text": "6 - Agree", "next": "swls_q5", "value": 6},
+      {"text": "7 - Strongly agree", "next": "swls_q5", "value": 7}
+    ]
+  },
+
+  "swls_q5": {
+    "id": "swls_q5",
+    "text": "5. If I could live my life over, I would change almost nothing.",
+    "options": [
+      {"text": "1 - Strongly disagree", "next": "end_swls", "value": 1},
+      {"text": "2 - Disagree", "next": "end_swls", "value": 2},
+      {"text": "3 - Slightly disagree", "next": "end_swls", "value": 3},
+      {"text": "4 - Neither agree nor disagree", "next": "end_swls", "value": 4},
+      {"text": "5 - Slightly agree", "next": "end_swls", "value": 5},
+      {"text": "6 - Agree", "next": "end_swls", "value": 6},
+      {"text": "7 - Strongly agree", "next": "end_swls", "value": 7}
+    ]
+  },
+
+  "end_swls": {
+    "id": "end_swls",
+    "text": "✅ Thank you for completing SWLS. Calculating your results...",
+    "options": []
+  }
+}

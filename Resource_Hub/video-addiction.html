@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Addiction Videos - SUKOON</title>
+  <link href="https://fonts.googleapis.com/css?family=Inter:400,600,700&display=swap" rel="stylesheet" />
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: 'Inter', sans-serif;
+      color: #e2e8f0;
+      position: relative;
+      overflow-x: hidden;
+      background: url('background.jpg') center center / cover no-repeat fixed;
+    }
+    #overlay {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100vw;
+      height: 100vh;
+      background-color: rgba(0,0,0,0.35);
+      backdrop-filter: blur(4px);
+      z-index: -1;
+    }
+    header {
+      padding: 1rem;
+      text-align: center;
+    }
+    header h1 {
+      color: #fff;
+      font-weight: 700;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.8);
+      margin: 2rem 0 1rem;
+    }
+    main.hub-main {
+      max-width: 900px;
+      margin: 0 auto 2rem auto;
+      padding: 1rem;
+      color: #f0f9ff;
+    }
+    .video-card {
+      background: rgba(255,255,255,0.1);
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+      padding: 1rem 1.5rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      gap: 1.5rem;
+      align-items: flex-start;
+      transition: background-color 0.3s ease;
+    }
+    .video-card:hover {
+      background: rgba(255,255,255,0.15);
+    }
+    .iframe-container {
+      position: relative;
+      flex: 0 0 480px;
+      height: 270px; /* 16:9 aspect ratio */
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+      background: black;
+    }
+    .iframe-container iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+    .video-info {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-width: 0;
+    }
+    .video-title {
+      font-weight: 700;
+      font-size: 1.25rem;
+      margin-bottom: 0.5rem;
+      color: #0055ff;
+      text-shadow: 0 1px 3px rgba(248, 245, 245, 0.8);
+      overflow-wrap: break-word;
+    }
+    .video-desc {
+      font-size: 1rem;
+      line-height: 1.4;
+      max-height: 6em;
+      overflow: auto;
+      color: #00bfff;
+      text-shadow: 0 1px 2px rgba(255, 253, 253, 0.6);
+      padding-right: 0.3rem;
+      overflow-wrap: break-word;
+    }
+    .back-link {
+      display: inline-block;
+      margin-top: 2rem;
+      font-weight: 600;
+      color: #0ea5e9;
+      text-decoration: none;
+      border: 2px solid #0ea5e9;
+      padding: 0.5rem 1.2rem;
+      border-radius: 14px;
+      transition: background-color 0.2s, color 0.2s;
+    }
+    .back-link:hover {
+      background-color: #0ea5e9;
+      color: white;
+    }
+    @media (max-width: 768px) {
+      .video-card {
+        flex-direction: column;
+        max-width: 100%;
+        padding: 1rem;
+      }
+      .iframe-container {
+        flex: unset;
+        height: auto;
+        padding-bottom: 56.25%;
+        position: relative;
+      }
+      .iframe-container iframe {
+        position: absolute;
+        top: 0; left: 0;
+        width: 100%;
+        height: 100%;
+      }
+      .video-info {
+        min-width: auto;
+        margin-top: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="overlay"></div>
+
+  <header>
+    <h1>Videos for Addiction</h1>
+  </header>
+  <main class="hub-main">
+
+    <div class="video-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/hBC7i-vHWsU" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="video-info">
+        <div class="video-title">What causes addiction, and why is it so hard to treat? - Judy Grisel</div>
+        <div class="video-desc">Take a look at the science of how addictive drugs affect your body and why substance addiction can be so difficult to treat.</div>
+      </div>
+    </div>
+
+    <div class="video-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/gZOcLix4PGc" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="video-info">
+        <div class="video-title">A Quick Way To Overcome Addiction</div>
+        <div class="video-desc">Stories of recovery and guidance for addiction support networks.</div>
+      </div>
+    </div>
+
+    <div class="video-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/BVg2bfqblGI" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="video-info">
+        <div class="video-title">How Childhood Trauma Leads to Addiction - Gabor Maté</div>
+        <div class="video-desc">Gabor Maté CM (born January 6, 1944) is a Hungarian-born Canadian physician. He has a background in family practice and a special interest in childhood development and trauma, and in their potential lifelong impacts on physical and mental health, including on autoimmune disease, cancer, ADHD, addictions, and a wide range of other conditions.</div>
+      </div>
+    </div>
+
+    <div class="video-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/ys6TCO_olOc" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="video-info">
+        <div class="video-title">The Best Explanation of Addiction I’ve Ever Heard – Dr. Gabor Maté</div>
+        <div class="video-desc">For more videos like this, follow FightMediocrity on X: [https://x.com/FightReads](https://x.com/FightReads) If you are struggling, consider an online therapy session with our partner BetterHelp: [https://tryonlinetherapy.com/fightmed](https://tryonlinetherapy.com/fightmed)....</div>
+      </div>
+    </div>
+
+    <div class="video-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/4W5N00l19SM" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="video-info">
+        <div class="video-title">Steps to Recovery</div>
+        <div class="video-desc">Effective methods and approaches to overcoming addiction.</div>
+      </div>
+    </div>
+
+    <a href="video.html" class="back-link">Back to Video Categories</a>
+  </main>
+</body>
+</html>

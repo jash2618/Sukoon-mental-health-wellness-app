@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ADHD Podcasts - SUKOON</title>
+  <link href="https://fonts.googleapis.com/css?family=Inter:400,600,700&display=swap" rel="stylesheet" />
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: 'Inter', sans-serif;
+      color: #e2e8f0;
+      position: relative;
+      overflow-x: hidden;
+      background: url('background.jpg') center center / cover no-repeat fixed;
+    }
+    #overlay {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100vw;
+      height: 100vh;
+      background-color: rgba(0,0,0,0.35);
+      backdrop-filter: blur(4px);
+      z-index: -1;
+    }
+    header {
+      padding: 1rem;
+      text-align: center;
+    }
+    header h1 {
+      color: #fff;
+      font-weight: 700;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.8);
+      margin: 2rem 0 1rem;
+    }
+    main.hub-main {
+      max-width: 900px;
+      margin: 0 auto 2rem auto;
+      padding: 1rem;
+      color: #f0f9ff;
+    }
+    .podcast-card {
+      background: rgba(255,255,255,0.1);
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+      padding: 1rem 1.5rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      gap: 1.5rem;
+      align-items: flex-start;
+      transition: background-color 0.3s ease;
+    }
+    .podcast-card:hover {
+      background: rgba(255,255,255,0.15);
+    }
+    .iframe-container {
+      position: relative;
+      flex: 0 0 480px;
+      height: 270px; /* 16:9 aspect ratio for 480 width */
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+      background: black;
+    }
+    .iframe-container iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+    .podcast-info {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-width: 0;
+    }
+    .podcast-title {
+      font-weight: 700;
+      font-size: 1.25rem;
+      margin-bottom: 0.5rem;
+      color: #0055ff;
+      text-shadow: 0 1px 3px rgba(248, 245, 245, 0.8);
+      overflow-wrap: break-word;
+    }
+    .podcast-desc {
+      font-size: 1rem;
+      line-height: 1.4;
+      max-height: 6em;
+      overflow: auto;
+      color: #00bfff;
+      text-shadow: 0 1px 2px rgba(255, 253, 253, 0.6);
+      padding-right: 0.3rem;
+      overflow-wrap: break-word;
+    }
+    .back-link {
+      display: inline-block;
+      margin-top: 2rem;
+      font-weight: 600;
+      color: #0ea5e9;
+      text-decoration: none;
+      border: 2px solid #0ea5e9;
+      padding: 0.5rem 1.2rem;
+      border-radius: 14px;
+      transition: background-color 0.2s, color 0.2s;
+    }
+    .back-link:hover {
+      background-color: #0ea5e9;
+      color: white;
+    }
+    @media (max-width: 768px) {
+      .podcast-card {
+        flex-direction: column;
+        max-width: 100%;
+        padding: 1rem;
+      }
+      .iframe-container {
+        flex: unset;
+        height: auto;
+        padding-bottom: 56.25%;
+        position: relative;
+      }
+      .iframe-container iframe {
+        position: absolute;
+        top: 0; left: 0;
+        width: 100%;
+        height: 100%;
+      }
+      .podcast-info {
+        min-width: auto;
+        margin-top: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="overlay"></div>
+
+  <header>
+    <h1>Podcasts for ADHD</h1>
+  </header>
+  <main class="hub-main">
+    <div class="podcast-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/JiwZQNYlGQI" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="podcast-info">
+        <div class="podcast-title">Failing at Normal: An ADHD Success Story | Jessica McCabe | TEDxBratislava</div>
+        <div class="podcast-desc">Jessica McCabe tells us the story of her life. Once a gifted child with bright future, who later lives a life of constant failures, because of her ADHD diagnosis. Until one thing changed everything and she realized that she is not alone. Her YouTube channel HowtoADHD is dedicated to help not only people with ADHD, but also their parents, partners and teachers to remind them that they are not alone.</div>
+      </div>
+    </div>
+
+    <div class="podcast-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/xWMDGW2Mpjc" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="podcast-info">
+        <div class="podcast-title">#1 BRAIN EXPERT: “If I Had ADHD, This is EXACTLY What I’d Do!” #1 Trick to Focus NOW</div>
+        <div class="podcast-desc">Today, Jay reunites with the ever-popular Dr. Daniel Amen, a pioneering psychiatrist and clinical neuroscientist, to unravel one of the most misunderstood mental health topics today: ADHD. With society bombarded by endless distractions, overstimulation, and information overload, many are left questioning whether they truly have ADHD or are simply overwhelmed by the modern world.</div>
+      </div>
+    </div>
+
+    <div class="podcast-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/O4xC9S-erAA" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="podcast-info">
+        <div class="podcast-title">What Is ADHD? 7-Minute Easy Explanation By Mental Health Doctor</div>
+        <div class="podcast-desc">Check out our podcast with Havovi Hyderabadwalla.</div>
+      </div>
+    </div>
+
+    <div class="podcast-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/hFL6qRIJZ_Y" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="podcast-info">
+        <div class="podcast-title">ADHD & How Anyone Can Improve Their Focus</div>
+        <div class="podcast-desc">How executive dysfunction affects ADHD and ways to manage it.</div>
+      </div>
+    </div>
+
+    <div class="podcast-card">
+      <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/LZacXMQmSG8" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <div class="podcast-info">
+        <div class="podcast-title">The No.1 ADHD Expert: How To Master Your ADHD - Dr NED Hallowell</div>
+        <div class="podcast-desc">Separating fact from fiction about ADHD medications and treatments.</div>
+      </div>
+    </div>
+
+    <a href="podcast.html" class="back-link">Back to Podcast Categories</a>
+  </main>
+</body>
+</html>

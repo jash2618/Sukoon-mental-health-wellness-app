@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panic Support</title>
+    <link rel="stylesheet" href="home.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Panic Page Specific Styles */
+        .panic-container {
+            min-height: 100vh;
+            background: linear-gradient(rgba(11, 58, 103, 0.85), rgba(46, 97, 120, 0.75)), url('background.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .panic-content {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 600px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+        }
+
+        .panic-title {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3rem;
+            font-weight: 700;
+            color: #0b3a67;
+            margin-bottom: 20px;
+            text-shadow: 0 2px 8px rgba(11, 58, 103, 0.3);
+        }
+
+        .panic-subtitle {
+            color: #2e6178;
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        .panic-button {
+            background: linear-gradient(135deg, #dc2626, #ef4444);
+            color: white;
+            border: none;
+            padding: 20px 40px;
+            border-radius: 15px;
+            font-size: 1.5rem;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: 0 8px 24px rgba(220, 38, 38, 0.3);
+            transition: all 0.3s ease;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .panic-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 32px rgba(220, 38, 38, 0.4);
+        }
+
+        .panic-button:active {
+            transform: translateY(-1px);
+        }
+
+        .panic-button:disabled {
+            opacity: 0.7;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .panic-main-content {
+            display: none;
+        }
+
+        .panic-section {
+            display: none;
+            margin: 20px 0;
+        }
+
+        .panic-section.active {
+            display: block;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            color: #0b3a67;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .timer {
+            font-size: 3rem;
+            color: #009bd6;
+            font-weight: 700;
+            margin: 20px 0;
+            text-shadow: 0 2px 8px rgba(0, 155, 214, 0.3);
+        }
+
+        .breathing-circles {
+            position: relative;
+            width: 200px;
+            height: 200px;
+            margin: 30px auto;
+        }
+
+        .breathing-circle {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            transition: all 1s cubic-bezier(0.4, 2, 0.6, 1);
+            opacity: 0.8;
+        }
+
+        .circle-1 {
+            width: 200px;
+            height: 200px;
+            background: rgba(0, 155, 214, 0.1);
+            border: 3px solid #009bd6;
+        }
+
+        .circle-2 {
+            width: 140px;
+            height: 140px;
+            background: rgba(0, 155, 214, 0.15);
+            border: 2px solid #009bd6;
+        }
+
+        .circle-3 {
+            width: 80px;
+            height: 80px;
+            background: rgba(0, 155, 214, 0.2);
+            border: 2px solid #009bd6;
+        }
+
+        .breathing-instruction {
+            font-size: 1.5rem;
+            color: #2e6178;
+            margin: 20px 0;
+            font-weight: 500;
+        }
+
+        .technique-content {
+            text-align: left;
+            background: rgba(0, 155, 214, 0.05);
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px 0;
+        }
+
+        .technique-name {
+            font-size: 1.8rem;
+            color: #0b3a67;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .technique-steps {
+            font-size: 1.1rem;
+            color: #2e6178;
+            line-height: 1.8;
+        }
+
+        .technique-steps ol {
+            margin: 15px 0;
+            padding-left: 20px;
+        }
+
+        .technique-steps li {
+            margin: 10px 0;
+        }
+
+        .youtube-container {
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        .youtube-video-container {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .youtube-embed {
+            width: 100%;
+            max-width: 500px;
+            height: 300px;
+            border-radius: 15px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+            background: #000;
+        }
+
+        .youtube-embed.error {
+            display: none;
+        }
+
+        .video-fallback {
+            width: 100%;
+            max-width: 500px;
+            height: 300px;
+            border-radius: 15px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+            background: #f8f9fa;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .video-fallback a {
+            color: #009bd6;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 10px;
+            display: inline-block;
+            padding: 10px 20px;
+            background: rgba(0, 155, 214, 0.1);
+            border-radius: 8px;
+            border: 1px solid #009bd6;
+        }
+
+        .video-fallback a:hover {
+            background: rgba(0, 155, 214, 0.2);
+        }
+
+        .video-controls {
+            margin-top: 15px;
+        }
+
+        .soothing-audio {
+            width: 100%;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+
+        .memory-game {
+            background: rgba(0, 155, 214, 0.05);
+            padding: 30px;
+            border-radius: 20px;
+            margin: 20px 0;
+        }
+
+        .memory-board {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 15px;
+            max-width: 400px;
+            margin: 20px auto;
+        }
+
+        .memory-card {
+            width: 70px;
+            height: 90px;
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            cursor: pointer;
+            user-select: none;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .memory-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+        }
+
+        .memory-card.flipped {
+            background: rgba(0, 155, 214, 0.1);
+            border-color: #009bd6;
+        }
+
+        .memory-card.matched {
+            background: rgba(0, 155, 214, 0.2);
+            border-color: #009bd6;
+        }
+
+        .game-score {
+            font-size: 1.3rem;
+            color: #009bd6;
+            font-weight: 600;
+            margin: 20px 0;
+        }
+
+        .ending-video-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .ending-video {
+            width: 100%;
+            max-width: 600px;
+            border-radius: 15px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+        }
+
+        .completion-message {
+            font-size: 1.5rem;
+            color: #0b3a67;
+            margin: 20px 0;
+            font-weight: 600;
+        }
+
+        .back-button {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            background: rgba(255, 255, 255, 0.9);
+            border: none;
+            padding: 12px 20px;
+            border-radius: 25px;
+            color: #0b3a67;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            z-index: 1000;
+        }
+
+        .back-button:hover {
+            background: rgba(255, 255, 255, 1);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+        }
+
+        @media (max-width: 768px) {
+            .panic-content {
+                padding: 30px 20px;
+                margin: 10px;
+            }
+            
+            .panic-title {
+                font-size: 2.5rem;
+            }
+            
+            .breathing-circles {
+                width: 150px;
+                height: 150px;
+            }
+            
+            .circle-1 {
+                width: 150px;
+                height: 150px;
+            }
+            
+            .circle-2 {
+                width: 105px;
+                height: 105px;
+            }
+            
+            .circle-3 {
+                width: 60px;
+                height: 60px;
+            }
+            
+            .memory-board {
+                grid-template-columns: repeat(4, 1fr);
+                gap: 10px;
+            }
+            
+            .memory-card {
+                width: 60px;
+                height: 80px;
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+
+    <!-- Panic Support Content -->
+    <div class="panic-container">
+        <a href="home.html" class="back-button">
+            ← Back to Home
+        </a>
+        
+        <div class="panic-content">
+            <h1 class="panic-title">🆘 Panic Support</h1>
+            <p class="panic-subtitle">
+                You're safe here. Take a deep breath and let us guide you through this moment with calming techniques and support.
+            </p>
+            
+            <button id="panic-button" class="panic-button">
+                🚨 Start Panic Support Session
+            </button>
+
+            <!-- Main Content (Hidden Initially) -->
+            <div id="panic-main-content" class="panic-main-content">
+                
+                <!-- Meditation Section -->
+                <div id="meditation-section" class="panic-section">
+                    <h2 class="section-title">🧘‍♀️ Guided Breathing</h2>
+                    <div class="breathing-circles">
+                        <div class="breathing-circle circle-1"></div>
+                        <div class="breathing-circle circle-2"></div>
+                        <div class="breathing-circle circle-3"></div>
+                    </div>
+                    <div id="meditation-timer" class="timer">1:00</div>
+                    <div id="breathing-instruction" class="breathing-instruction">
+                        A gentle voice will guide you: <span id="breath-text">Breathe in</span>
+                    </div>
+                </div>
+
+                <!-- Gap Section -->
+                <div id="gap-section" class="panic-section">
+                    <h2 class="section-title">⏳ Preparing Grounding</h2>
+                    <div id="gap-timer" class="timer">10</div>
+                </div>
+
+                <!-- Grounding Section -->
+                <div id="grounding-section" class="panic-section">
+                    <h2 class="section-title">🌱 Grounding Techniques</h2>
+                    <div id="technique-content" class="technique-content">
+                        <div id="technique-name" class="technique-name"></div>
+                        <div id="technique-steps" class="technique-steps"></div>
+                        <div id="youtube-container" class="youtube-container"></div>
+                    </div>
+                </div>
+
+                <!-- Soothing Audio Section -->
+                <div id="soothing-section" class="panic-section">
+                    <h2 class="section-title">🎵 Soothing Sounds</h2>
+                    <audio id="soothing-audio" class="soothing-audio" controls>
+                        Your browser does not support the audio element.
+                    </audio>
+                </div>
+
+                <!-- Memory Game Section -->
+                <div id="game-section" class="panic-section">
+                    <h2 class="section-title">🎮 Calming Memory Game</h2>
+                    <div class="memory-game">
+                        <div id="memory-board" class="memory-board"></div>
+                        <div id="game-score" class="game-score">Score: 0</div>
+                        <button id="game-restart-btn" class="panic-button" style="display: none; font-size: 1rem; padding: 12px 24px;">
+                            🔄 Restart Game
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Ending Video Section -->
+                <div id="ending-section" class="panic-section">
+                    <h2 class="section-title">✨ Session Complete</h2>
+                    <div class="ending-video-container">
+                        <video id="ending-video" class="ending-video" controls>
+                            <source src="WhatsApp Video 2025-09-20 at 20.31.13.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <div class="completion-message">
+                            Thank you for taking care of yourself. You're doing great! 💙
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Panic Support JavaScript
+        const PANIC_API_URL = 'http://localhost:5003';
+
+        let currentSession = null;
+        let meditationActive = false;
+        let memoryGame = null;
+
+        // Initialize
+        document.getElementById('panic-button').addEventListener('click', startPanicSession);
+
+        async function startPanicSession() {
+            try {
+                console.log('Starting panic session...');
+                console.log('API URL:', PANIC_API_URL);
+
+                const response = await fetch(`${PANIC_API_URL}/start_panic`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    }
+                });
+
+                console.log('Response status:', response.status);
+                console.log('Response ok:', response.ok);
+
+                if (!response.ok) {
+                    throw new Error(`Failed to start panic session: ${response.status}`);
+                }
+
+                currentSession = await response.json();
+                console.log('Session data received:', currentSession);
+
+                document.getElementById('panic-button').style.display = 'none';
+                document.getElementById('panic-main-content').style.display = 'block';
+
+                startMeditation(
+                    currentSession.meditation_duration,
+                    currentSession.gap_duration,
+                    currentSession.techniques,
+                    currentSession.soothing_sound
+                );
+            } catch (error) {
+                console.error('Error starting panic session:', error);
+                alert('Unable to start panic session. Please check if the backend server is running on port 5003.');
+            }
+        }
+
+        function startMeditation(duration, gap, techniques, soothingSound) {
+            let timer = duration;
+            const timerDiv = document.getElementById('meditation-timer');
+            const breathText = document.getElementById('breath-text');
+            const breathingInstruction = document.getElementById('breathing-instruction');
+            
+            showSection('meditation-section');
+            
+            // Breath intervals
+            const breathIn = 4;
+            const breathOut = 6;
+            let breathPhases = [
+                {text: 'Breathe in', duration: breathIn, scale: 1.15},
+                {text: 'Breathe out', duration: breathOut, scale: 0.85}
+            ];
+            let phaseIdx = 0;
+            let phaseTimeout = null;
+            meditationActive = true;
+
+            const circles = document.querySelectorAll('.breathing-circle');
+
+            function setCircleScale(scale) {
+                circles.forEach((c, i) => {
+                    c.style.transform = `translate(-50%, -50%) scale(${scale + i*0.05})`;
+                });
+            }
+
+            function speakBreath(text, cb) {
+                if ('speechSynthesis' in window) {
+                    window.speechSynthesis.cancel();
+                    const msg = new SpeechSynthesisUtterance(text);
+                    msg.rate = 0.9;
+                    msg.pitch = 1.1;
+                    msg.volume = 0.8;
+                    msg.onend = cb;
+                    window.speechSynthesis.speak(msg);
+                } else if (cb) {
+                    setTimeout(cb, 100);
+                }
+            }
+
+            function nextBreathPhase() {
+                if (!meditationActive) return;
+                breathText.textContent = breathPhases[phaseIdx].text;
+                setCircleScale(breathPhases[phaseIdx].scale);
+                speakBreath(breathPhases[phaseIdx].text, () => {
+                    if (!meditationActive) return;
+                    phaseTimeout = setTimeout(() => {
+                        if (!meditationActive) return;
+                        phaseIdx = (phaseIdx + 1) % breathPhases.length;
+                        nextBreathPhase();
+                    }, breathPhases[phaseIdx].duration * 1000);
+                });
+            }
+
+            // Start first phase
+            breathText.textContent = breathPhases[phaseIdx].text;
+            setCircleScale(breathPhases[phaseIdx].scale);
+            speakBreath(breathPhases[phaseIdx].text, () => {
+                if (!meditationActive) return;
+                phaseTimeout = setTimeout(() => {
+                    if (!meditationActive) return;
+                    phaseIdx = (phaseIdx + 1) % breathPhases.length;
+                    nextBreathPhase();
+                }, breathPhases[phaseIdx].duration * 1000);
+            });
+
+            timerDiv.textContent = `${Math.floor(timer/60)}:${(timer%60).toString().padStart(2,'0')}`;
+            const interval = setInterval(() => {
+                timer--;
+                timerDiv.textContent = `${Math.floor(timer/60)}:${(timer%60).toString().padStart(2,'0')}`;
+                if (timer <= 0) {
+                    clearInterval(interval);
+                    meditationActive = false;
+                    window.speechSynthesis.cancel();
+                    if (phaseTimeout) clearTimeout(phaseTimeout);
+                    startGap(gap, () => startGrounding(techniques, soothingSound, 0), 'Preparing Grounding Techniques');
+                }
+            }, 1000);
+        }
+
+        function startGap(gap, nextFn, label) {
+            gap = 3; // Force all gaps to 3 seconds
+            let timer = gap;
+            const timerDiv = document.getElementById('gap-timer');
+            showSection('gap-section');
+            timerDiv.textContent = timer;
+            const interval = setInterval(() => {
+                timer--;
+                timerDiv.textContent = timer;
+                if (timer <= 0) {
+                    clearInterval(interval);
+                    nextFn();
+                }
+            }, 1000);
+        }
+
+        function startGrounding(techniques, soothingSound, idx) {
+            if (idx >= techniques.length) {
+                playSoothing(soothingSound);
+                return;
+            }
+            const technique = techniques[idx];
+            showTechnique(technique, soothingSound, techniques, idx, () => {
+                if (idx < techniques.length - 1) {
+                    startGap(3, () => startGrounding(techniques, soothingSound, idx + 1), 'Preparing Next Technique');
+                } else {
+                    playSoothing(soothingSound);
+                }
+            });
+        }
+
+        function showTechnique(technique, soothingSound, techniques, techniqueIdx, onComplete) {
+            showSection('grounding-section');
+            
+            const nameDiv = document.getElementById('technique-name');
+            const stepsDiv = document.getElementById('technique-steps');
+            const youtubeDiv = document.getElementById('youtube-container');
+            
+            nameDiv.textContent = technique.name;
+            
+            let stepsHtml = '<ol>';
+            for (let i = 0; i < technique.steps.length; i++) {
+                stepsHtml += `<li>${technique.steps[i]}</li>`;
+            }
+            stepsHtml += '</ol>';
+            stepsDiv.innerHTML = stepsHtml;
+            
+            // Show YouTube video if present
+            if (technique.youtube) {
+                console.log('YouTube URL found:', technique.youtube);
+                let videoId = '';
+                const match = technique.youtube.match(/(?:v=|youtu.be\/)([\w-]{11})/);
+                if (match) {
+                    videoId = match[1];
+                    console.log('Video ID extracted:', videoId);
+                } else {
+                    console.error('Could not extract video ID from:', technique.youtube);
+                }
+
+                if (videoId) {
+                    console.log('Video ID extracted:', videoId);
+
+                    // Try multiple approaches to fix Error 153
+                    const embedUrls = [
+                        `https://www.youtube.com/embed/${videoId}?rel=0&modestbranding=1&playsinline=1&enablejsapi=1&origin=${window.location.origin || 'https://localhost'}`,
+                        `https://www.youtube.com/embed/${videoId}?rel=0&modestbranding=1&playsinline=1&enablejsapi=1`,
+                        `https://www.youtube.com/embed/${videoId}?rel=0&modestbranding=1&iv_load_policy=3`,
+                        `https://www.youtube.com/embed/${videoId}?rel=0&wmode=transparent&enablejsapi=1&origin=localhost`
+                    ];
+
+                    youtubeDiv.innerHTML = `
+                        <div class="youtube-video-container">
+                            <iframe class="youtube-embed"
+                                src="${embedUrls[0]}"
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                allowfullscreen
+                                sandbox="allow-scripts allow-same-origin allow-presentation">
+                            </iframe>
+                            <div class="video-controls">
+                                <p style="margin: 10px 0; color: #2e6178; font-size: 0.9rem;">
+                                    Watch the video above, then click continue when finished.
+                                </p>
+                                <button id="continue-video-btn" class="panic-button" style="font-size: 1rem; padding: 12px 24px;">
+                                    ✅ Continue to Next Step
+                                </button>
+                            </div>
+                        </div>
+                    `;
+
+                    // Add event listener to the continue button
+                    const continueBtn = document.getElementById('continue-video-btn');
+                    if (continueBtn) {
+                        continueBtn.addEventListener('click', onComplete);
+                        console.log('Continue button event listener added');
+                    } else {
+                        console.error('Continue button not found!');
+                    }
+
+                    // Fallback: try different URLs if the first one fails
+                    const iframe = youtubeDiv.querySelector('iframe');
+                    let currentUrlIndex = 0;
+
+                    iframe.onerror = function() {
+                        currentUrlIndex++;
+                        if (currentUrlIndex < embedUrls.length) {
+                            console.log('Trying fallback URL:', embedUrls[currentUrlIndex]);
+                            iframe.src = embedUrls[currentUrlIndex];
+                        } else {
+                            console.error('All YouTube embed URLs failed - using privacy-enhanced fallback');
+                            youtubeDiv.innerHTML = `
+                                <div class="video-fallback">
+                                    <iframe class="youtube-embed" width="100%" height="300"
+                                        src="https://www.youtube-nocookie.com/embed/${videoId}?rel=0&modestbranding=1&playsinline=1&iv_load_policy=3"
+                                        title="YouTube privacy-enhanced video"
+                                        frameborder="0"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                        allowfullscreen
+                                        referrerpolicy="strict-origin-when-cross-origin">
+                                    </iframe>
+                                    <p style="color: #666; font-size: 0.9rem; margin: 10px 0;">
+                                        Privacy-enhanced YouTube player. <a href="${technique.youtube}" target="_blank" style="color: #009bd6;">Open in YouTube</a> if needed.
+                                    </p>
+                                    <button id="continue-video-btn" class="panic-button" style="font-size: 1rem; padding: 12px 24px;">
+                                        ✅ Continue to Next Step
+                                    </button>
+                                </div>
+                            `;
+                            document.getElementById('continue-video-btn').addEventListener('click', onComplete);
+                        }
+                    };
+
+                } else {
+                    youtubeDiv.innerHTML = '<p style="color: #ef4444; font-weight: 500;">Invalid video URL</p>';
+                    setTimeout(onComplete, 2000);
+                }
+            } else {
+                youtubeDiv.innerHTML = '';
+                setTimeout(onComplete, 1000);
+            }
+        }
+
+        function playSoothing(soothingSound) {
+            showSection('soothing-section');
+            const audio = document.getElementById('soothing-audio');
+            audio.pause();
+            audio.currentTime = 0;
+            audio.src = `${PANIC_API_URL}/audio/${soothingSound}`;
+            audio.load();
+            
+            setTimeout(() => {
+                const playPromise = audio.play();
+                if (playPromise !== undefined) {
+                    playPromise.catch((err) => {
+                        console.log('Autoplay failed:', err);
+                    });
+                }
+            }, 100);
+            
+            audio.onended = () => {
+                startMemoryGame();
+            };
+        }
+
+        function startMemoryGame() {
+            showSection('game-section');
+            
+            const emojis = ['🐶','🌸','🍩','🦄','🦊','🍉','🐱','🌻','🍦','🐧','🍓','🦋','🐥','🍔','🐼','🍕','🐰','🍪','🦙','🍭','🐢','🍎','🐮','🍇','🐨','🍒','🦁','🍔','🐯','🍪'];
+            const selected = shuffle(emojis).slice(0, 10);
+            let cards = [...selected, ...selected];
+            cards = shuffle(cards);
+            let flipped = [];
+            let matched = [];
+            let lock = false;
+            let score = 0;
+            
+            const boardDiv = document.getElementById('memory-board');
+            const scoreDiv = document.getElementById('game-score');
+            const restartBtn = document.getElementById('game-restart-btn');
+            
+            restartBtn.style.display = 'none';
+            
+            let html = '';
+            for (let i = 0; i < 20; i++) {
+                html += `<div class="memory-card" data-idx="${i}">❓</div>`;
+            }
+            boardDiv.innerHTML = html;
+            scoreDiv.textContent = 'Score: 0';
+            
+            const cardEls = document.querySelectorAll('.memory-card');
+            cardEls.forEach(card => {
+                card.onclick = function() {
+                    if (lock) return;
+                    const idx = parseInt(card.getAttribute('data-idx'));
+                    if (flipped.includes(idx) || matched.includes(idx)) return;
+                    
+                    card.textContent = cards[idx];
+                    card.classList.add('flipped');
+                    flipped.push(idx);
+                    
+                    if (flipped.length === 2) {
+                        lock = true;
+                        setTimeout(() => {
+                            const [i1, i2] = flipped;
+                            if (cards[i1] === cards[i2]) {
+                                matched.push(i1, i2);
+                                cardEls[i1].classList.add('matched');
+                                cardEls[i2].classList.add('matched');
+                                score += 5;
+                                scoreDiv.textContent = 'Score: ' + score;
+                                
+                                if (matched.length === 20) {
+                                    boardDiv.innerHTML = `<div style="text-align: center; padding: 20px;"><h3 style="color: #0b3a67; margin-bottom: 15px;">🎉 Congratulations! 🎉</h3><div style="font-size: 1.5rem; color: #009bd6; margin-bottom: 20px;">You matched all pairs!</div><div style="font-size: 1.2rem; color: #2e6178;">Your Score: ${score}</div></div>`;
+                                    restartBtn.style.display = 'none';
+                                    setTimeout(() => {
+                                        showEndingVideo();
+                                    }, 2000);
+                                }
+                            } else {
+                                cardEls[i1].textContent = '❓';
+                                cardEls[i2].textContent = '❓';
+                                cardEls[i1].classList.remove('flipped');
+                                cardEls[i2].classList.remove('flipped');
+                            }
+                            flipped = [];
+                            lock = false;
+                        }, 800);
+                    }
+                };
+            });
+            
+            restartBtn.onclick = startMemoryGame;
+        }
+
+        function showEndingVideo() {
+            showSection('ending-section');
+            const video = document.getElementById('ending-video');
+            video.pause();
+            video.currentTime = 0;
+            video.load();
+            
+            setTimeout(() => {
+                const playPromise = video.play();
+                if (playPromise !== undefined) {
+                    playPromise.catch(() => {});
+                }
+            }, 500);
+            
+            video.onended = function() {
+                setTimeout(() => {
+                    alert('Session complete! You did great taking care of yourself. 💙');
+                    window.location.href = 'home.html';
+                }, 1000);
+            };
+        }
+
+        function showSection(sectionId) {
+            // Hide all sections
+            document.querySelectorAll('.panic-section').forEach(section => {
+                section.classList.remove('active');
+            });
+            
+            // Show target section
+            document.getElementById(sectionId).classList.add('active');
+        }
+
+        function shuffle(arr) {
+            for (let i = arr.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [arr[i], arr[j]] = [arr[j], arr[i]];
+            }
+            return arr;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+{% extends "base_sukoon.html" %}
+
+{% block title %}Register - SUKOON{% endblock %}
+
+{% block content %}
+<div class="hero-section">
+    <h1 class="hero-title">Join <span style="color: #009bd6;">SUKOON</span></h1>
+    <p class="hero-description">
+        Create your account to start your journey towards better mental health.
+    </p>
+</div>
+
+<div class="card" style="max-width: 500px; margin: 40px auto;">
+    <div class="card-header">
+        <h2>Create Your Account</h2>
+        <p>Fill in your details to get started</p>
+    </div>
+
+    <form method="POST" style="padding: 0 24px 24px;">
+        <div class="form-group">
+            <label for="full_name">Full Name</label>
+            <input type="text" id="full_name" name="full_name" required
+                   placeholder="Enter your full name">
+        </div>
+
+        <div class="form-group">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" required
+                   placeholder="Choose a username">
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required
+                   placeholder="Enter your email address">
+        </div>
+
+        <div class="form-group">
+            <label for="phone">Phone Number (Optional)</label>
+            <input type="tel" id="phone" name="phone"
+                   placeholder="Enter your phone number">
+        </div>
+
+        <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required
+                   placeholder="Create a secure password">
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 20px;">
+            <i class="fas fa-user-plus"></i>
+            Create Account
+        </button>
+    </form>
+
+    <div style="text-align: center; padding: 20px 24px 0; border-top: 1px solid rgba(0,0,0,.1); margin-top: 20px;">
+        <p style="color: #2e6178; margin-bottom: 16px;">Already have an account?</p>
+        <a href="{{ url_for('login') }}" class="btn btn-secondary">
+            <i class="fas fa-sign-in-alt"></i>
+            Sign In
+        </a>
+    </div>
+</div>
+{% endblock %}

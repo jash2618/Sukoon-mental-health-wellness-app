@@ -1,0 +1,147 @@
+{% extends "base.html" %}
+
+{% block title %}SUKOON — Home{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="centerpiece" role="group" aria-label="Calming action">
+        <button class="sun-button" aria-label="Panic calm button" onclick="window.location.href='panic.html';">
+            <span class="sun-label">panic</span>
+        </button>
+    </div>
+    <p class="soothing-intro">
+        Welcome to <span class="brand-accent">Sukoon</span> — where peace finds you
+        <span class="intro-emoji" aria-hidden="true">🌸</span>
+    </p>
+
+    <p class="options-intro">Feeling overloaded? <span class="tap-here">Tap here</span> to offload 👩‍⚕️✨</p>
+
+    <div class="options-grid">
+        <div class="option-card online" aria-label="Consult psychologists online">
+            <div class="card-illustration" aria-hidden="true">
+                <!-- calming cloud-message icon -->
+                <svg width="80" height="80" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M6 15.5c-2.2 0-4-1.8-4-4 0-2 1.5-3.7 3.5-4 1-2.3 3.3-3.8 5.9-3.5 2.4.2 4.5 1.8 5.3 4 2.3.2 4.1 2.1 4.1 4.4 0 2.4-2 4.4-4.4 4.4H9l-3 2.2.9-2.5H6z" fill="#e6f4ff" stroke="#60a5fa" stroke-width="1.3"/>
+                    <rect x="8" y="9.8" width="8" height="2" rx="1" fill="#60a5fa" opacity=".9"/>
+                    <rect x="8" y="12.5" width="5.5" height="2" rx="1" fill="#93c5fd"/>
+                </svg>
+            </div>
+            <h3 class="card-title">Consult Top Psychologists Online</h3>
+            <button type="button" class="card-cta" onclick="window.location.href='/book_online';">Book Appointment</button>
+        </div>
+
+        <div class="option-card offline" aria-label="Meet your psychologist in-person">
+            <div class="card-illustration" aria-hidden="true">
+                <!-- quirky map-pin with heart icon -->
+                <svg width="80" height="80" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 22s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z" fill="#eef2ff" stroke="#8b5cf6" stroke-width="1.3"/>
+                    <path d="M12 12.8c2.2-1.8 3.6-3.2 2.7-4.6-.7-1-2.2-.9-2.7.4-.6-1.3-2-1.4-2.7-.4-.9 1.4.5 2.8 2.7 4.6z" fill="#a78bfa"/>
+                </svg>
+            </div>
+            <h3 class="card-title">Meet Your Psychologist In‑Person</h3>
+            <button type="button" class="card-cta" onclick="window.location.href='/book_offline';">Book Appointment</button>
+        </div>
+
+        
+            
+        
+    </div>
+
+    <section class="games-section">
+        <h2 class="games-title">🎮 Mindful Games</h2>
+        <p class="games-subtitle">Relax and play these soothing games</p>
+        <div class="games-grid">
+            <div class="game-card" onclick="openGame('wordScramble')">
+                <div class="game-icon">🔤</div>
+                <h3 class="game-name">Word Scramble</h3>
+                <p class="game-desc">Unscramble the words</p>
+            </div>
+            <div class="game-card" onclick="openGame('guessNumber')">
+                <div class="game-icon">🔢</div>
+                <h3 class="game-name">Guess the Number</h3>
+                <p class="game-desc">Find the hidden number</p>
+            </div>
+            <div class="game-card" onclick="openGame('memoryGame')">
+                <div class="game-icon">🧠</div>
+                <h3 class="game-name">Memory Game</h3>
+                <p class="game-desc">Match the pairs</p>
+            </div>
+            <div class="game-card" onclick="openGame('hangman')">
+                <div class="game-icon">🎯</div>
+                <h3 class="game-name">Hangman</h3>
+                <p class="game-desc">Guess the word</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="emergency-section">
+        <h2 class="emergency-title">🚨 Emergency Support</h2>
+        <div class="emergency-contacts">
+            <a href="tel:14416" class="emergency-button">
+                <div class="phone-icon">📞</div>
+                <span class="phone-number">14416</span>
+            </a>
+            <span class="emergency-or">OR</span>
+            <a href="tel:18008914416" class="emergency-button">
+                <div class="phone-icon">📞</div>
+                <span class="phone-number">1-800 891 4416</span>
+            </a>
+        </div>
+        <p class="emergency-note">Available 24/7 for immediate mental health support</p>
+    </section>
+
+    <section class="feedback-section">
+        <h2 class="feedback-title">Share Your Experience</h2>
+        <form class="feedback-form" id="feedbackForm">
+            <div class="form-group">
+                <label for="feedbackName">Name (Optional)</label>
+                <input type="text" id="feedbackName" name="name" placeholder="Your name" />
+            </div>
+            <div class="form-group">
+                <label for="feedbackEmail">Email (Optional)</label>
+                <input type="email" id="feedbackEmail" name="email" placeholder="your.email@example.com" />
+            </div>
+            <div class="form-group">
+                <label for="feedbackMessage">Your Feedback</label>
+                <textarea id="feedbackMessage" name="message" placeholder="How has Sukoon helped you? What can we improve?" required></textarea>
+            </div>
+            <div class="form-group">
+                <label for="feedbackRating">Rating</label>
+                <div class="rating-group">
+                    <input type="radio" id="star5" name="rating" value="5" />
+                    <label for="star5">⭐</label>
+                    <input type="radio" id="star4" name="rating" value="4" />
+                    <label for="star4">⭐</label>
+                    <input type="radio" id="star3" name="rating" value="3" />
+                    <label for="star3">⭐</label>
+                    <input type="radio" id="star2" name="rating" value="2" />
+                    <label for="star2">⭐</label>
+                    <input type="radio" id="star1" name="rating" value="1" />
+                    <label for="star1">⭐</label>
+                </div>
+            </div>
+            <button type="submit" class="feedback-submit">Submit Feedback</button>
+        </form>
+    </section>
+</section>
+
+<script>
+    // Feedback Form Handler
+    document.getElementById('feedbackForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const formData = new FormData(this);
+        const feedback = {
+            name: formData.get('name') || 'Anonymous',
+            email: formData.get('email') || '',
+            message: formData.get('message'),
+            rating: formData.get('rating') || '0'
+        };
+        
+        // Simulate form submission
+        alert('Thank you for your feedback! We appreciate your input.');
+        this.reset();
+    });
+
+    // Game Functions (openGame, closeGame, etc.) should be included here or in a separate JS file
+</script>
+{% endblock %}

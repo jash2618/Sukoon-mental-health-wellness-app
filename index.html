@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sukoon Panic Mode</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Sukoon Panic Mode</h1>
+        <button id="panic-btn">Panic Button</button>
+        <div id="main-content" style="display:none;">
+            <div id="meditation-section">
+                <h2>Meditation</h2>
+                <div class="concentric-circles">
+                    <div class="circle circle1"></div>
+                    <div class="circle circle2"></div>
+                    <div class="circle circle3"></div>
+                </div>
+                <div id="meditation-timer">1:00</div>
+                <div id="meditation-instruction">A lady will guide you: <span id="breath-text">Breathe in</span></div>
+            </div>
+            <div id="gap-section" style="display:none;">
+                <h2>Get Ready for Grounding</h2>
+                <div id="gap-timer">10</div>
+            </div>
+            <div id="grounding-section" style="display:none;">
+                <h2>Grounding Technique</h2>
+                <div id="technique-text"></div>
+                <div id="technique-youtube" style="margin:10px 0;"></div>
+                <div id="technique-youtube-embed" style="margin:10px 0;"></div>
+                <div id="grounding-timer">30</div>
+            </div>
+            <div id="soothing-section" style="display:none;">
+                <h2>Soothing Sound</h2>
+                <audio id="soothing-audio" controls autoplay>
+                    <!-- Source will be set by JS -->
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+            <div id="game-section" style="display:none;">
+                <h2>Memory Game</h2>
+                <div id="game-content"></div>
+                <button id="game-restart-btn" style="display:none;">Restart Game</button>
+            </div>
+            <div id="ending-video-section" style="display:none;text-align:center;">
+                <video id="ending-video" width="480" controls>
+                    <source src="/static/ending.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <div style="margin-top:10px;color:#0077ff;font-size:1.1rem;">Thank you for using Sukoon!</div>
+            </div>
+        </div>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>
